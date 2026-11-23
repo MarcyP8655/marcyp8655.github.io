@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-21",
-  "round_note": "Black Friday Week weekend: a cast-iron skillet, the viral Stanley tumbler and a Wi-Fi fix join the AirTag and Fire TV Stick at record lows.",
+  "updated": "2026-11-23",
+  "round_note": "Thanksgiving week deals: kitchen prep tools, home organizing and K-beauty at Black Friday prices, plus record lows on the Fire TV Stick, AirTag and Blink doorbell.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -27,10 +27,22 @@
       "query": "TP-Link WiFi extender with ethernet port RE315"
     },
     {
+      "name": "Blink Video Doorbell 2K+",
+      "category": "Tech",
+      "why": "Amazon's newest battery video doorbell, with night vision and two-way talk, at more than half off for Black Friday.",
+      "query": "Blink Video Doorbell 2K+"
+    },
+    {
       "name": "La Roche-Posay Cicaplast Balm B5",
       "category": "Beauty",
       "why": "A soothing, multi-purpose balm for dry, chapped winter skin. A dermatologist favorite that's on sale in Amazon's early Black Friday deals.",
       "query": "La Roche-Posay Cicaplast Balm B5"
+    },
+    {
+      "name": "Medicube Zero Pore Pads",
+      "category": "Beauty",
+      "why": "Exfoliating toner pads that brighten and smooth skin, from one of the most popular K-beauty brands on Amazon. About 30% off right now.",
+      "query": "Medicube Zero Pore Pads 2.0"
     },
     {
       "name": "Hanes EcoSmart Pullover Hoodie",
@@ -39,16 +51,10 @@
       "query": "Hanes Men's EcoSmart Fleece Pullover Hoodie"
     },
     {
-      "name": "Lillusory Lightweight Cardigan",
-      "category": "Fashion",
-      "why": "An easy, open-front cardigan that's back on sale for Black Friday. Comfortable for lounging and dressy enough for holiday dinners.",
-      "query": "Lillusory lightweight oversized cardigan sweater"
-    },
-    {
-      "name": "Eddie Bauer Plush Throw Blanket",
+      "name": "Delamu 2-Tier Under-Sink Organizer",
       "category": "Home",
-      "why": "A large, two-sided plush throw that's more than half off right now. An easy, cozy holiday gift for almost anyone.",
-      "query": "Eddie Bauer ultra plush throw blanket"
+      "why": "Pull-out shelves that tame the clutter under kitchen and bathroom sinks. One of this week's standout home deals.",
+      "query": "Delamu 2 tier under sink organizer"
     },
     {
       "name": "Lodge 10.25-Inch Cast-Iron Skillet",
@@ -57,10 +63,10 @@
       "query": "Lodge 10.25 inch cast iron skillet"
     },
     {
-      "name": "YETI Rambler 16 oz Travel Bottle",
-      "category": "Fitness",
-      "why": "A leakproof insulated travel bottle that keeps coffee hot on the commute, discounted in Amazon's Black Friday sale.",
-      "query": "YETI Rambler 16 oz Travel Bottle"
+      "name": "Astercook 13-Piece Knife Set",
+      "category": "Kitchen",
+      "why": "A colorful, coated knife set with blade guards, deeply discounted in Amazon's early Black Friday kitchen deals. Handy for Thanksgiving prep.",
+      "query": "Astercook knife set 13 pieces"
     },
     {
       "name": "Stanley Quencher H2.0 Tumbler",
@@ -87,17 +93,11 @@
       "query": "LEGO Star Wars Advent Calendar 2026"
     },
     {
-      "name": "Squishmallows Disney Pajama Stitch",
-      "category": "Toys",
-      "why": "A 10-inch Stitch Squishmallow in pajamas. Plush toys like this are among the most-requested kids' gifts this season.",
-      "query": "Squishmallows Disney Pajama Stitch HugMees 10 inch"
-    },
-    {
       "name": "Play-Doh Modeling Compound 10-Pack",
       "category": "Toys",
       "why": "Ten colorful cans of Play-Doh for kids 2 and up. Play-Doh is among the toy brands Amazon put on sale for Black Friday Week.",
       "query": "Play-Doh Modeling Compound 10 pack"
     }
   ],
-  "look": "peppermint"
+  "look": "cocoa"
 }
