@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-23",
-  "round_note": "Thanksgiving week deals: kitchen prep tools, home organizing and K-beauty at Black Friday prices, plus record lows on the Fire TV Stick, AirTag and Blink doorbell.",
+  "updated": "2026-11-25",
+  "round_note": "Happy Thanksgiving! Black Friday's best stocking stuffers are here: batteries at their lowest price ever, a pocket flashlight, puzzle toys and the AirTag at a new all-time low.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -11,26 +11,20 @@
     {
       "name": "Apple AirTag (2nd Generation)",
       "category": "Tech",
-      "why": "Track keys, luggage or a pet from your iPhone. Amazon's Black Friday sale matches its all-time low for a single AirTag.",
+      "why": "Track keys, luggage or a pet from your iPhone. A single AirTag just hit a new all-time low in Amazon's Black Friday sale.",
       "query": "Apple AirTag 2nd generation"
-    },
-    {
-      "name": "Kasa Smart Plug Mini (4-Pack)",
-      "category": "Tech",
-      "why": "Four small Wi-Fi plugs that put lamps and holiday lights on a schedule or voice control. One of this week's most popular smart-home markdowns.",
-      "query": "Kasa Smart Plug Mini 4 pack"
-    },
-    {
-      "name": "TP-Link Wi-Fi Extender with Ethernet Port",
-      "category": "Tech",
-      "why": "A plug-in extender that fixes Wi-Fi dead spots in far rooms. More than half off in Amazon's Black Friday sale.",
-      "query": "TP-Link WiFi extender with ethernet port RE315"
     },
     {
       "name": "Blink Video Doorbell 2K+",
       "category": "Tech",
       "why": "Amazon's newest battery video doorbell, with night vision and two-way talk, at more than half off for Black Friday.",
       "query": "Blink Video Doorbell 2K+"
+    },
+    {
+      "name": "OLIGHT iMini 2 Keychain Flashlight",
+      "category": "Tech",
+      "why": "A tiny rechargeable keychain light, and editors' pick for best stocking stuffer in Amazon's Black Friday sale at 40% off.",
+      "query": "OLIGHT iMini 2 rechargeable keychain flashlight"
     },
     {
       "name": "La Roche-Posay Cicaplast Balm B5",
@@ -51,22 +45,22 @@
       "query": "Hanes Men's EcoSmart Fleece Pullover Hoodie"
     },
     {
-      "name": "Delamu 2-Tier Under-Sink Organizer",
+      "name": "Energizer AA and AAA Batteries (48 Count)",
       "category": "Home",
-      "why": "Pull-out shelves that tame the clutter under kitchen and bathroom sinks. One of this week's standout home deals.",
-      "query": "Delamu 2 tier under sink organizer"
+      "why": "A big mixed battery pack for remotes and new toys, at its lowest price ever. A smart buy before gifts get unwrapped.",
+      "query": "Energizer AA AAA batteries 48 count combo pack"
+    },
+    {
+      "name": "Bedsure Fleece Throw Blanket",
+      "category": "Home",
+      "why": "A soft, inexpensive fleece throw in lots of colors, 42% off in Amazon's Black Friday sale. An easy cozy gift.",
+      "query": "Bedsure fleece throw blanket"
     },
     {
       "name": "Lodge 10.25-Inch Cast-Iron Skillet",
       "category": "Kitchen",
       "why": "A pre-seasoned skillet that handles everything from pancakes to steak and lasts for decades. Discounted for the first time in months.",
       "query": "Lodge 10.25 inch cast iron skillet"
-    },
-    {
-      "name": "Astercook 13-Piece Knife Set",
-      "category": "Kitchen",
-      "why": "A colorful, coated knife set with blade guards, deeply discounted in Amazon's early Black Friday kitchen deals. Handy for Thanksgiving prep.",
-      "query": "Astercook knife set 13 pieces"
     },
     {
       "name": "Stanley Quencher H2.0 Tumbler",
@@ -93,11 +87,17 @@
       "query": "LEGO Star Wars Advent Calendar 2026"
     },
     {
-      "name": "Play-Doh Modeling Compound 10-Pack",
+      "name": "Shashibo Magnetic Puzzle Cube",
       "category": "Toys",
-      "why": "Ten colorful cans of Play-Doh for kids 2 and up. Play-Doh is among the toy brands Amazon put on sale for Black Friday Week.",
-      "query": "Play-Doh Modeling Compound 10 pack"
+      "why": "A shape-shifting magnetic fidget cube that keeps kids and adults busy. A favorite stocking stuffer, on sale for Black Friday.",
+      "query": "Shashibo shape shifting magnetic puzzle cube"
+    },
+    {
+      "name": "Magna-Tiles MicroMags Travel Set",
+      "category": "Toys",
+      "why": "A pocket-size magnetic tile set for building on the go. A great small gift for kids, discounted this week.",
+      "query": "Magna-Tiles MicroMags travel set"
     }
   ],
-  "look": "cocoa"
+  "look": "holiday"
 }
