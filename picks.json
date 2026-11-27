@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-25",
-  "round_note": "Happy Thanksgiving! Black Friday's best stocking stuffers are here: batteries at their lowest price ever, a pocket flashlight, puzzle toys and the AirTag at a new all-time low.",
+  "updated": "2026-11-27",
+  "round_note": "It's Black Friday: stocking-stuffer beauty sets, tiny gifts that fit in a sock, and the Fire TV Stick, AirTag and Stanley tumbler still at their lowest prices.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -15,22 +15,10 @@
       "query": "Apple AirTag 2nd generation"
     },
     {
-      "name": "Blink Video Doorbell 2K+",
-      "category": "Tech",
-      "why": "Amazon's newest battery video doorbell, with night vision and two-way talk, at more than half off for Black Friday.",
-      "query": "Blink Video Doorbell 2K+"
-    },
-    {
       "name": "OLIGHT iMini 2 Keychain Flashlight",
       "category": "Tech",
       "why": "A tiny rechargeable keychain light, and editors' pick for best stocking stuffer in Amazon's Black Friday sale at 40% off.",
       "query": "OLIGHT iMini 2 rechargeable keychain flashlight"
-    },
-    {
-      "name": "La Roche-Posay Cicaplast Balm B5",
-      "category": "Beauty",
-      "why": "A soothing, multi-purpose balm for dry, chapped winter skin. A dermatologist favorite that's on sale in Amazon's early Black Friday deals.",
-      "query": "La Roche-Posay Cicaplast Balm B5"
     },
     {
       "name": "Medicube Zero Pore Pads",
@@ -39,10 +27,16 @@
       "query": "Medicube Zero Pore Pads 2.0"
     },
     {
-      "name": "Hanes EcoSmart Pullover Hoodie",
-      "category": "Fashion",
-      "why": "A soft fleece hoodie at more than half off, within a couple of dollars of its lowest price. A cheap, dependable winter layer.",
-      "query": "Hanes Men's EcoSmart Fleece Pullover Hoodie"
+      "name": "LANEIGE Lip Sleeping Mask Gift Set",
+      "category": "Beauty",
+      "why": "A holiday set of the cult-favorite overnight lip mask, one of the standout beauty deals in Amazon's Black Friday sale.",
+      "query": "LANEIGE Lip Sleeping Mask holiday gift set"
+    },
+    {
+      "name": "Grace & Stella Trio Under Eye Patches",
+      "category": "Beauty",
+      "why": "Three kinds of cooling under-eye patches in one set, marked down for Black Friday. An easy self-care stocking stuffer.",
+      "query": "Grace and Stella trio under eye patches set of 3"
     },
     {
       "name": "Energizer AA and AAA Batteries (48 Count)",
@@ -69,10 +63,10 @@
       "query": "Stanley Quencher H2.0 FlowState tumbler 40 oz"
     },
     {
-      "name": "Ferrero Rocher Holiday Gift Box",
-      "category": "Food",
-      "why": "Classic hazelnut chocolates in a gift-ready box. Holiday chocolate is up to 45% off in Amazon's Black Friday lineup.",
-      "query": "Ferrero Rocher holiday gift box 24 count"
+      "name": "Hydro Flask Micro Bottle",
+      "category": "Fitness",
+      "why": "A tiny insulated bottle that clips onto a bag, picked as one of the best Black Friday stocking stuffers under $20.",
+      "query": "Hydro Flask micro bottle"
     },
     {
       "name": "Bocce's Bakery Dog Advent Calendar",
@@ -97,7 +91,13 @@
       "category": "Toys",
       "why": "A pocket-size magnetic tile set for building on the go. A great small gift for kids, discounted this week.",
       "query": "Magna-Tiles MicroMags travel set"
+    },
+    {
+      "name": "LEGO Snowman Ornaments",
+      "category": "Toys",
+      "why": "A small LEGO build that doubles as a tree ornament and fits in a stocking. On sale for Black Friday.",
+      "query": "LEGO snowman ornaments"
     }
   ],
-  "look": "holiday"
+  "look": "blackfriday"
 }
