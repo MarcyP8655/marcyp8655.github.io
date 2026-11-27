@@ -53,6 +53,11 @@ h1 em { font-style: italic; font-weight: 600; color: var(--berry); }
 .lede { max-width: 58ch; color: var(--muted); font-size: 1.08rem; margin: 0; }
 .note { max-width: 62ch; margin: 0; font-size: .98rem; padding: 10px 14px; border-left: 3px solid var(--gold); background: var(--surface); border-radius: 0 8px 8px 0; }
 .note:empty { display: none; }
+.searchbar { display: flex; flex-wrap: wrap; gap: 8px; max-width: 600px; margin-top: 4px; }
+.searchbar label { flex-basis: 100%; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.searchbar input { flex: 1 1 220px; min-width: 0; font: 500 16px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.searchbar input:focus { outline: 3px solid var(--gold); outline-offset: 1px; }
+.searchbar .btn { margin-top: 0; }
 
 .rail { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--line); display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .rail button { flex: 0 0 auto; font: 600 14px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; cursor: pointer; }
@@ -122,6 +127,11 @@ footer strong { color: var(--ink); }
     <div class="stamp"><span>Gift-ready finds, refreshed every other day</span><span>Last update <b id="updated">Oct 28, 2026</b></span></div>
     <h1>Marcy's <em>Finds</em></h1>
     <p class="lede">Affordable, fast-selling Amazon products, picked from the best-seller charts and holiday deal lists. Tap any item to see today's price on Amazon.</p>
+    <div class="searchbar" role="search">
+      <label for="amzq">Search all of Amazon</label>
+      <input id="amzq" type="search" placeholder="Try &quot;air fryer&quot; or &quot;kids snow boots&quot;" autocomplete="off" enterkeyhint="search">
+      <a class="btn" id="amzgo" href="https://www.amazon.com/?tag=marcy02ff-20" target="_blank" rel="sponsored noopener">Search Amazon →</a>
+    </div>
     <p class="note" id="roundNote"></p>
   </header>
 
@@ -255,6 +265,12 @@ function apply(d) {
   renderRail(); renderGrid();
 }
 renderStatic();
+(function () {
+  const q = document.getElementById("amzq"), go = document.getElementById("amzgo");
+  const sync = () => { const t = q.value.trim(); go.href = t ? search(t) : amz("/"); };
+  q.addEventListener("input", sync);
+  q.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); sync(); go.click(); } });
+})();
 try { apply(JSON.parse(document.getElementById("fallback").textContent)); } catch (e) {}
 fetch("picks.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(apply).catch(() => {});
 </script>
