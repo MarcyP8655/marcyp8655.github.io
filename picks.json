@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27",
-  "round_note": "It's Black Friday: stocking-stuffer beauty sets, tiny gifts that fit in a sock, and the Fire TV Stick, AirTag and Stanley tumbler still at their lowest prices.",
+  "updated": "2026-11-29",
+  "round_note": "Cyber Monday weekend: last-call prices on stocking stuffers, the Owala bottle, Crest Whitestrips and the Fire TV Stick before deals end Nov 30.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -21,12 +21,6 @@
       "query": "OLIGHT iMini 2 rechargeable keychain flashlight"
     },
     {
-      "name": "Medicube Zero Pore Pads",
-      "category": "Beauty",
-      "why": "Exfoliating toner pads that brighten and smooth skin, from one of the most popular K-beauty brands on Amazon. About 30% off right now.",
-      "query": "Medicube Zero Pore Pads 2.0"
-    },
-    {
       "name": "LANEIGE Lip Sleeping Mask Gift Set",
       "category": "Beauty",
       "why": "A holiday set of the cult-favorite overnight lip mask, one of the standout beauty deals in Amazon's Black Friday sale.",
@@ -37,6 +31,12 @@
       "category": "Beauty",
       "why": "Three kinds of cooling under-eye patches in one set, marked down for Black Friday. An easy self-care stocking stuffer.",
       "query": "Grace and Stella trio under eye patches set of 3"
+    },
+    {
+      "name": "Crest 3D Whitestrips",
+      "category": "Beauty",
+      "why": "Popular teeth-whitening strips that reliably go on sale for Cyber Monday. A good time to stock up or gift a box.",
+      "query": "Crest 3D Whitestrips Professional Effects"
     },
     {
       "name": "Energizer AA and AAA Batteries (48 Count)",
@@ -51,6 +51,12 @@
       "query": "Bedsure fleece throw blanket"
     },
     {
+      "name": "P.F. Candle Co. Soy Candle",
+      "category": "Home",
+      "why": "A small-business soy candle in crowd-pleasing scents that makes a stellar gift or stocking stuffer.",
+      "query": "P.F. Candle Co. scented soy wax candle"
+    },
+    {
       "name": "Lodge 10.25-Inch Cast-Iron Skillet",
       "category": "Kitchen",
       "why": "A pre-seasoned skillet that handles everything from pancakes to steak and lasts for decades. Discounted for the first time in months.",
@@ -63,22 +69,10 @@
       "query": "Stanley Quencher H2.0 FlowState tumbler 40 oz"
     },
     {
-      "name": "Hydro Flask Micro Bottle",
+      "name": "Owala FreeSip Water Bottle (24 oz)",
       "category": "Fitness",
-      "why": "A tiny insulated bottle that clips onto a bag, picked as one of the best Black Friday stocking stuffers under $20.",
-      "query": "Hydro Flask micro bottle"
-    },
-    {
-      "name": "Bocce's Bakery Dog Advent Calendar",
-      "category": "Pets",
-      "why": "Twelve days of all-natural dog treats. A fun way to include the dog in the holiday countdown.",
-      "query": "Bocce's Bakery 12 day advent calendar for dogs"
-    },
-    {
-      "name": "LEGO Star Wars Advent Calendar 2026",
-      "category": "Toys",
-      "why": "A build-a-day Star Wars countdown to Christmas, and one of the best-priced LEGO advent calendars this season.",
-      "query": "LEGO Star Wars Advent Calendar 2026"
+      "why": "The sip-or-swig insulated bottle that editors keep calling the easiest holiday gift, discounted for Cyber Week.",
+      "query": "Owala FreeSip 24 oz stainless steel water bottle"
     },
     {
       "name": "Shashibo Magnetic Puzzle Cube",
@@ -97,7 +91,13 @@
       "category": "Toys",
       "why": "A small LEGO build that doubles as a tree ornament and fits in a stocking. On sale for Black Friday.",
       "query": "LEGO snowman ornaments"
+    },
+    {
+      "name": "Play-Doh Ultimate Color Collection (65 Cans)",
+      "category": "Toys",
+      "why": "A bulk set of 65 mini Play-Doh cans. Great as one gift or split up as stocking stuffers.",
+      "query": "Play-Doh Ultimate Color Collection 65 pack"
     }
   ],
-  "look": "blackfriday"
+  "look": "winter"
 }
