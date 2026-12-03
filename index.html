@@ -141,6 +141,22 @@ footer strong { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .snow { display: none !important; } }
 @keyframes twinkle { 0%, 100% { opacity: 1; filter: none; } 50% { opacity: .35; box-shadow: none; } }
 @keyframes fall { 0% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(18px, 52vh) rotate(180deg); } 100% { transform: translate(-10px, 106vh) rotate(360deg); } }
+
+/* Ready-to-gift beauty sets */
+.giftsets { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.gift { position: relative; display: grid; gap: 6px; align-content: start; text-decoration: none; color: var(--ink); padding: 34px 46px 18px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+.gift::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--berry); }
+.gift::after { content: ""; position: absolute; top: 0; bottom: 0; right: 26px; width: 8px; background: var(--berry); opacity: .18; }
+.gift .bow { position: absolute; top: 2px; right: 14px; font-size: 22px; line-height: 1; z-index: 1; }
+.gift .for { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--berry); }
+.gift strong { font-family: var(--display); font-weight: 600; font-size: 1.12rem; line-height: 1.2; }
+.gift p { margin: 0; color: var(--muted); font-size: .92rem; }
+.gift .go { margin-top: 6px; font-weight: 600; font-size: .92rem; color: var(--berry); }
+.gift:hover { border-color: var(--gold); }
+.gift-more { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.gift-more .btn { margin-top: 0; }
+.gift-more .btn.alt { background: transparent; color: var(--ink); border: 1px dashed var(--pine); }
+:root[data-look="blackfriday"] .gift strong, :root[data-look="peppermint"] .gift strong, :root[data-look="cocoa"] .gift strong { font-weight: 400; }
 </style>
 </head>
 <body>
@@ -168,6 +184,12 @@ footer strong { color: var(--ink); }
     <div class="grid" id="grid"></div>
   </section>
 
+  <section id="beauty-sets">
+    <div class="section-head"><h2>Ready-to-gift beauty sets</h2><p>Boxed and ready to wrap. Tap to see today's price</p></div>
+    <div class="giftsets" id="giftsets"></div>
+    <div class="gift-more" id="giftmore"></div>
+  </section>
+
   <section>
     <div class="section-head"><h2>Live best-seller charts</h2><p>Updated hourly by Amazon</p></div>
     <div class="shelves" id="shelves"></div>
@@ -192,6 +214,17 @@ const TAG = "marcy02ff-20";
 const amz = (path) => `https://www.amazon.com${path}${path.includes("?") ? "&" : "?"}tag=${TAG}`;
 const search = (q, extra = "") => amz(`/s?k=${encodeURIComponent(q)}${extra}`);
 
+const GIFTSETS = [
+  ["For the body-care lover", "Sol de Janeiro Jet Set", "Travel-size cream, body wash and mist in the cult-favorite scent, packed in a gift pouch.", "Sol de Janeiro Jet Set gift set"],
+  ["For dry winter lips", "LANEIGE Lip Sleeping Mask Gift Set", "The overnight lip mask everyone asks for, in a festive holiday set of flavors.", "LANEIGE Lip Sleeping Mask holiday gift set"],
+  ["For the stocking", "Burt's Bees Lip Balm Gift Set", "A handful of classic balms in a holiday box. An easy grab for coworkers, teachers and neighbors.", "Burt's Bees lip balm holiday gift set"],
+  ["For Mom or Grandma", "L'Occitane Almond or Shea Hand Cream Gift Set", "Rich French hand creams in a pretty box. Feels luxe without the luxe price.", "L'Occitane hand cream gift set"],
+  ["For the skincare fan", "The Ordinary Serum Gift Set", "A starter bundle of the brand's best-selling serums for a simple glow routine.", "The Ordinary serum gift set"],
+  ["For the nail polish lover", "OPI Holiday Mini Nail Lacquer Gift Set", "Mini bottles in this season's festive shades. Fun for a gift exchange too.", "OPI holiday mini nail lacquer gift set"],
+  ["For the makeup beginner", "Real Techniques Everyday Essentials Brush Set", "Soft, easy-to-use brushes for foundation, blush and eyes, plus a sponge.", "Real Techniques Everyday Essentials brush set"],
+  ["For him", "Every Man Jack Beard & Body Gift Set", "Sandalwood beard oil, wash and body care in a ready-to-wrap box.", "Every Man Jack sandalwood gift set men"]
+];
+const GIFTMORE = [["Shop all beauty gift sets under $25", "beauty gift sets for women", "&rh=p_36%3A-2500"], ["Men's grooming gift sets", "men's grooming gift set", ""], ["Self-care gift baskets", "spa gift basket for women", ""]];
 const SHELVES = [
   ["Best Sellers", "Top 100 across every department", "/gp/bestsellers/"],
   ["Movers & Shakers", "Biggest sales-rank jumps today", "/gp/movers-and-shakers/"],
@@ -269,6 +302,18 @@ function renderGrid() {
   document.getElementById("count").textContent = `${list.length} item${list.length === 1 ? "" : "s"}`;
 }
 function renderStatic() {
+  const g = document.getElementById("giftsets");
+  GIFTSETS.forEach(([who, name, why, q]) => {
+    const a = el("a", { class: "gift", href: search(q), target: "_blank", rel: "sponsored noopener" });
+    a.appendChild(el("span", { class: "bow", "aria-hidden": "true" }, "🎀"));
+    a.appendChild(el("span", { class: "for" }, who));
+    a.appendChild(el("strong", {}, name));
+    a.appendChild(el("p", {}, why));
+    a.appendChild(el("span", { class: "go" }, "See it on Amazon →"));
+    g.appendChild(a);
+  });
+  const gm = document.getElementById("giftmore");
+  GIFTMORE.forEach(([t, q, extra], i) => gm.appendChild(el("a", { class: i ? "btn alt" : "btn", href: search(q, extra), target: "_blank", rel: "sponsored noopener" }, t)));
   const s = document.getElementById("shelves");
   SHELVES.forEach(([t, d, path]) => {
     const a = el("a", { class: "shelf", href: amz(path), target: "_blank", rel: "sponsored noopener" });
