@@ -118,14 +118,40 @@ footer strong { color: var(--ink); }
 :root[data-look="cocoa"] h1, :root[data-look="cocoa"] h2, :root[data-look="cocoa"] .card h3, :root[data-look="cocoa"] .shelf strong { font-weight: 400; }
 :root[data-look="peppermint"] .ribbon { background: repeating-linear-gradient(90deg, var(--berry) 0 18px, var(--surface) 18px 26px); }
 :root[data-look="cocoa"] .ribbon { background: repeating-linear-gradient(-45deg, var(--berry) 0 10px, var(--gold) 10px 20px); }
+
+/* Festive extras (shown Nov 15 to Jan 6) */
+.lights { position: relative; height: 34px; overflow: hidden; display: none; }
+.festive .lights { display: block; }
+.lights::before { content: ""; position: absolute; left: -2%; right: -2%; top: -22px; height: 34px; border-bottom: 2px solid #3b3a2e; border-radius: 0 0 50% 50% / 0 0 18px 18px; opacity: .7; }
+.lights .row { position: absolute; inset: 0; display: flex; justify-content: space-around; padding: 0 6px; }
+.lights i { display: block; width: 10px; height: 16px; border-radius: 50% 50% 45% 45%; margin-top: var(--y, 8px); position: relative; background: var(--c); box-shadow: 0 0 10px 2px var(--c); }
+.lights i::before { content: ""; position: absolute; left: 2px; top: -4px; width: 6px; height: 5px; background: #4a4a3c; border-radius: 2px; }
+.snow { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; display: none; }
+.festive .snow { display: block; }
+.snow span { position: absolute; top: -12px; color: #fff; text-shadow: 0 0 3px rgba(80, 100, 130, .55); font-size: var(--s, 14px); left: var(--x, 50%); opacity: .85; }
+.countdown { display: none; align-items: center; gap: 10px; width: fit-content; background: var(--berry); color: var(--berry-ink); border-radius: 999px; padding: 7px 16px 7px 12px; font-weight: 600; font-size: .95rem; }
+.festive .countdown { display: inline-flex; }
+.countdown .tree { font-size: 1.2rem; }
+.festive .section-head h2::before { content: "✦ "; color: var(--gold); }
+.festive h1 em::after { content: " ❄"; font-size: .55em; vertical-align: super; color: var(--gold); font-style: normal; }
+@media (prefers-reduced-motion: no-preference) {
+  .lights i { animation: twinkle 2.4s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  .snow span { animation: fall var(--t, 12s) linear infinite; animation-delay: var(--d, 0s); }
+}
+@media (prefers-reduced-motion: reduce) { .snow { display: none !important; } }
+@keyframes twinkle { 0%, 100% { opacity: 1; filter: none; } 50% { opacity: .35; box-shadow: none; } }
+@keyframes fall { 0% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(18px, 52vh) rotate(180deg); } 100% { transform: translate(-10px, 106vh) rotate(360deg); } }
 </style>
 </head>
 <body>
 <div class="ribbon" aria-hidden="true"></div>
+<div class="lights" aria-hidden="true"><div class="row" id="lights"></div></div>
+<div class="snow" id="snow" aria-hidden="true"></div>
 <div class="wrap">
   <header class="hero">
     <div class="stamp"><span>Gift-ready finds, refreshed every other day</span><span>Last update <b id="updated">Oct 28, 2026</b></span></div>
     <h1>Marcy's <em>Finds</em></h1>
+    <p class="countdown" id="countdown"><span class="tree" aria-hidden="true">🎄</span><span id="countText"></span></p>
     <p class="lede">Affordable, fast-selling Amazon products, picked from the best-seller charts and holiday deal lists. Tap any item to see today's price on Amazon.</p>
     <div class="searchbar" role="search">
       <label for="amzq">Search all of Amazon</label>
@@ -273,6 +299,41 @@ renderStatic();
 })();
 try { apply(JSON.parse(document.getElementById("fallback").textContent)); } catch (e) {}
 fetch("picks.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(apply).catch(() => {});
+</script>
+<script>
+(function () {
+  const now = new Date(), y = now.getFullYear(), m = now.getMonth(), d = now.getDate();
+  const inSeason = (m === 10 && d >= 15) || m === 11 || (m === 0 && d <= 6);
+  if (!inSeason) return;
+  document.documentElement.classList.add("festive");
+  const colors = ["#e53935", "#fdd835", "#43a047", "#1e88e5", "#ff8f00", "#d81b60"];
+  const row = document.getElementById("lights"), n = Math.max(12, Math.round(window.innerWidth / 42));
+  for (let i = 0; i < n; i++) {
+    const b = document.createElement("i"), t = i / (n - 1);
+    b.style.setProperty("--c", colors[i % colors.length]);
+    b.style.setProperty("--y", (4 + Math.sin(t * Math.PI) * 10).toFixed(1) + "px");
+    b.style.setProperty("--d", ((i * 0.37) % 2.4).toFixed(2) + "s");
+    row.appendChild(b);
+  }
+  const snow = document.getElementById("snow"), flakes = ["❄", "❅", "❆", "•"];
+  for (let i = 0; i < 36; i++) {
+    const f = document.createElement("span");
+    f.textContent = flakes[i % flakes.length];
+    f.style.setProperty("--x", (Math.random() * 100).toFixed(1) + "%");
+    f.style.setProperty("--s", (8 + Math.random() * 12).toFixed(0) + "px");
+    f.style.setProperty("--t", (9 + Math.random() * 10).toFixed(1) + "s");
+    f.style.setProperty("--d", (-Math.random() * 18).toFixed(1) + "s");
+    snow.appendChild(f);
+  }
+  const txt = document.getElementById("countText");
+  const xmas = new Date(y, 11, 25), today = new Date(y, m, d);
+  const days = Math.round((xmas - today) / 86400000);
+  if (m === 11 && days > 1) txt.textContent = days + " days until Christmas";
+  else if (days === 1) txt.textContent = "Christmas is tomorrow!";
+  else if (days === 0) txt.textContent = "Merry Christmas!";
+  else if (m === 10) txt.textContent = days + " days until Christmas";
+  else txt.textContent = "Happy New Year!";
+})();
 </script>
 </body>
 </html>
