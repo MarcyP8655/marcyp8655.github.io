@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "round_note": "Cyber Monday is over, but some deals are still hanging on: the AirTag, a JBL speaker and a $9 hoodie, plus stocking stuffers to fill out your Christmas list.",
+  "updated": "2026-12-03",
+  "round_note": "Cozy cocoa look for early December: fresh stocking stuffers, a smart plug for the tree lights and a go-to winter sweater.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -15,12 +15,6 @@
       "query": "Apple AirTag 2nd generation"
     },
     {
-      "name": "OLIGHT iMini 2 Keychain Flashlight",
-      "category": "Tech",
-      "why": "A tiny rechargeable keychain light, and editors' pick for best stocking stuffer in Amazon's Black Friday sale at 40% off.",
-      "query": "OLIGHT iMini 2 rechargeable keychain flashlight"
-    },
-    {
       "name": "JBL Go 4 Portable Speaker",
       "category": "Tech",
       "why": "A pocket-size waterproof Bluetooth speaker that's still discounted after Cyber Monday. An easy gift for teens and adults.",
@@ -33,16 +27,16 @@
       "query": "Babelio pocket mini portable white noise machine"
     },
     {
+      "name": "Amazon Smart Plug",
+      "category": "Tech",
+      "why": "Put the Christmas tree lights or coffee maker on a timer and switch them with Alexa. An easy, low-cost first smart-home gadget.",
+      "query": "Amazon Smart Plug"
+    },
+    {
       "name": "LANEIGE Lip Sleeping Mask Gift Set",
       "category": "Beauty",
       "why": "A holiday set of the cult-favorite overnight lip mask, one of the standout beauty deals in Amazon's Black Friday sale.",
       "query": "LANEIGE Lip Sleeping Mask holiday gift set"
-    },
-    {
-      "name": "Grace & Stella Trio Under Eye Patches",
-      "category": "Beauty",
-      "why": "Three kinds of cooling under-eye patches in one set, marked down for Black Friday. An easy self-care stocking stuffer.",
-      "query": "Grace and Stella trio under eye patches set of 3"
     },
     {
       "name": "e.l.f. Sheer You Glow Lip & Cheek Duo",
@@ -51,16 +45,28 @@
       "query": "e.l.f. Sheer You Glow lip and cheek duo"
     },
     {
-      "name": "Hanes Men's Pullover Hoodie",
+      "name": "Starface Hydro-Star Salicylic Acid Pimple Patches",
+      "category": "Beauty",
+      "why": "Cheerful star-shaped patches that calm breakouts overnight. A favorite stocking stuffer for teens.",
+      "query": "Starface Hydro-Star salicylic acid pimple patches"
+    },
+    {
+      "name": "Anrabess Lightweight Crewneck Sweater",
       "category": "Fashion",
-      "why": "A basic fleece hoodie still marked down by about two-thirds after Cyber Monday. A cheap, reliable winter layer.",
-      "query": "Hanes Men's EcoSmart Fleece Pullover Hoodie"
+      "why": "A soft, versatile knit that works for work, holiday parties and everyday layering. Shoppers often buy it in more than one color.",
+      "query": "Anrabess lightweight crewneck sweater women"
     },
     {
       "name": "P.F. Candle Co. Soy Candle",
       "category": "Home",
       "why": "A small-business soy candle in crowd-pleasing scents that makes a stellar gift or stocking stuffer.",
       "query": "P.F. Candle Co. scented soy wax candle"
+    },
+    {
+      "name": "Genuine Fred Neat & Novel Book Sponges (3-Pack)",
+      "category": "Kitchen",
+      "why": "Kitchen sponges shaped like little novels. A funny, useful gift for the book lover who does the dishes.",
+      "query": "Genuine Fred Neat and Novel book sponges"
     },
     {
       "name": "Owala FreeSip Water Bottle (24 oz)",
@@ -75,29 +81,23 @@
       "query": "Shashibo shape shifting magnetic puzzle cube"
     },
     {
-      "name": "Magna-Tiles MicroMags Travel Set",
-      "category": "Toys",
-      "why": "A pocket-size magnetic tile set for building on the go. A great small gift for kids, discounted this week.",
-      "query": "Magna-Tiles MicroMags travel set"
-    },
-    {
       "name": "LEGO Snowman Ornaments",
       "category": "Toys",
       "why": "A small LEGO build that doubles as a tree ornament and fits in a stocking. On sale for Black Friday.",
       "query": "LEGO snowman ornaments"
     },
     {
-      "name": "Play-Doh Ultimate Color Collection (65 Cans)",
-      "category": "Toys",
-      "why": "A bulk set of 65 mini Play-Doh cans. Great as one gift or split up as stocking stuffers.",
-      "query": "Play-Doh Ultimate Color Collection 65 pack"
-    },
-    {
       "name": "Flip 7 With a Vengeance Card Game",
       "category": "Toys",
       "why": "A fast push-your-luck card game for family game nights over the holidays. Small enough for a stocking.",
       "query": "Flip 7 With a Vengeance card game"
+    },
+    {
+      "name": "Liar's UNO Card Game",
+      "category": "Toys",
+      "why": "A bluffing twist on the classic that gets the whole family laughing. Small enough to fit in a stocking.",
+      "query": "Liar's UNO card game"
     }
   ],
-  "look": "peppermint"
+  "look": "cocoa"
 }
