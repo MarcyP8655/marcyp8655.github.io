@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "round_note": "Cozy cocoa look for early December: fresh stocking stuffers, a smart plug for the tree lights and a go-to winter sweater.",
+  "updated": "2026-12-05",
+  "round_note": "Under three weeks to Christmas: cozy warm-ups, movie-night treats and easy stocking stuffers that still ship in time.",
   "picks": [
     {
       "name": "Amazon Fire TV Stick 4K (New)",
@@ -21,16 +21,16 @@
       "query": "JBL Go 4 portable bluetooth speaker"
     },
     {
-      "name": "Babelio Pocket Mini White Noise Machine",
-      "category": "Tech",
-      "why": "A tiny portable sound machine for travel and naps, picked as one of the best stocking stuffers of 2026.",
-      "query": "Babelio pocket mini portable white noise machine"
-    },
-    {
       "name": "Amazon Smart Plug",
       "category": "Tech",
       "why": "Put the Christmas tree lights or coffee maker on a timer and switch them with Alexa. An easy, low-cost first smart-home gadget.",
       "query": "Amazon Smart Plug"
+    },
+    {
+      "name": "Rechargeable Electric Hand Warmers",
+      "category": "Tech",
+      "why": "USB-rechargeable pocket warmers that heat up in seconds. A practical gift for anyone who's always cold, and they double as a power bank on many models.",
+      "query": "rechargeable electric hand warmers 2 pack"
     },
     {
       "name": "LANEIGE Lip Sleeping Mask Gift Set",
@@ -39,34 +39,34 @@
       "query": "LANEIGE Lip Sleeping Mask holiday gift set"
     },
     {
-      "name": "e.l.f. Sheer You Glow Lip & Cheek Duo",
-      "category": "Beauty",
-      "why": "A sheer tint and lip combo from a drugstore favorite, recommended as a top stocking stuffer for teens.",
-      "query": "e.l.f. Sheer You Glow lip and cheek duo"
-    },
-    {
       "name": "Starface Hydro-Star Salicylic Acid Pimple Patches",
       "category": "Beauty",
       "why": "Cheerful star-shaped patches that calm breakouts overnight. A favorite stocking stuffer for teens.",
       "query": "Starface Hydro-Star salicylic acid pimple patches"
     },
     {
-      "name": "Anrabess Lightweight Crewneck Sweater",
-      "category": "Fashion",
-      "why": "A soft, versatile knit that works for work, holiday parties and everyday layering. Shoppers often buy it in more than one color.",
-      "query": "Anrabess lightweight crewneck sweater women"
+      "name": "Grace & Stella Under Eye Serum Roller",
+      "category": "Beauty",
+      "why": "A cooling roller that helps tired, puffy eyes look fresher. Tiny enough for a stocking.",
+      "query": "Grace and Stella under eye serum roller"
     },
     {
-      "name": "P.F. Candle Co. Soy Candle",
-      "category": "Home",
-      "why": "A small-business soy candle in crowd-pleasing scents that makes a stellar gift or stocking stuffer.",
-      "query": "P.F. Candle Co. scented soy wax candle"
+      "name": "Hanes Originals Fleece Crewneck Sweatshirt",
+      "category": "Fashion",
+      "why": "A soft, classic sweatshirt in lots of colors that fits almost anyone on your list. Easy last-minute gift.",
+      "query": "Hanes Originals fleece crewneck sweatshirt"
     },
     {
       "name": "Genuine Fred Neat & Novel Book Sponges (3-Pack)",
       "category": "Kitchen",
       "why": "Kitchen sponges shaped like little novels. A funny, useful gift for the book lover who does the dishes.",
       "query": "Genuine Fred Neat and Novel book sponges"
+    },
+    {
+      "name": "Ecolution Micro-Pop Microwave Popcorn Popper",
+      "category": "Kitchen",
+      "why": "A glass bowl that pops kernels in the microwave with no bags or oil needed. Perfect for holiday movie nights.",
+      "query": "Ecolution Micro-Pop microwave popcorn popper"
     },
     {
       "name": "Owala FreeSip Water Bottle (24 oz)",
@@ -99,5 +99,5 @@
       "query": "Liar's UNO card game"
     }
   ],
-  "look": "cocoa"
+  "look": "holiday"
 }
