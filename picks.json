@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-05",
-  "round_note": "Under three weeks to Christmas: cozy warm-ups, movie-night treats and easy stocking stuffers that still ship in time.",
+  "updated": "2026-12-07",
+  "look": "blackfriday",
+  "round_note": "This round goes all in on the season's top toys, tech and beauty gifts, 18 days before Christmas.",
   "picks": [
     {
-      "name": "Amazon Fire TV Stick 4K (New)",
+      "name": "Amazon Echo Dot (5th Gen)",
       "category": "Tech",
-      "why": "Amazon's brand-new 4K streaming stick at less than half price for Black Friday Week. A quick TV upgrade and an easy gift.",
-      "query": "Amazon Fire TV Stick 4K newest model"
+      "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
+      "query": "Amazon Echo Dot 5th Gen"
     },
     {
-      "name": "Apple AirTag (2nd Generation)",
+      "name": "JBL Go 5 Portable Speaker",
       "category": "Tech",
-      "why": "Track keys, luggage or a pet from your iPhone. A single AirTag just hit a new all-time low in Amazon's Black Friday sale.",
-      "query": "Apple AirTag 2nd generation"
+      "why": "A pocket-size, waterproof Bluetooth speaker with surprisingly big sound. Comes in bright, gift-ready colors.",
+      "query": "JBL Go 5 portable speaker"
     },
     {
-      "name": "JBL Go 4 Portable Speaker",
+      "name": "Apple AirTag",
       "category": "Tech",
-      "why": "A pocket-size waterproof Bluetooth speaker that's still discounted after Cyber Monday. An easy gift for teens and adults.",
-      "query": "JBL Go 4 portable bluetooth speaker"
+      "why": "Clip it to keys, a bag or luggage and find it in seconds with an iPhone. A perfect gift for the always-losing-things person.",
+      "query": "Apple AirTag"
     },
     {
-      "name": "Amazon Smart Plug",
+      "name": "Amazon Fire TV Stick 4K",
       "category": "Tech",
-      "why": "Put the Christmas tree lights or coffee maker on a timer and switch them with Alexa. An easy, low-cost first smart-home gadget.",
-      "query": "Amazon Smart Plug"
+      "why": "Turns any TV into a smart TV with streaming apps and Alexa voice search. Great for a guest room or dorm.",
+      "query": "Amazon Fire TV Stick 4K"
+    },
+    {
+      "name": "Anker Nano Travel Adapter (5-in-1)",
+      "category": "Tech",
+      "why": "One small plug with outlets and USB charging that works in most countries. Made for the frequent traveler.",
+      "query": "Anker Nano travel adapter 5-in-1"
     },
     {
       "name": "Rechargeable Electric Hand Warmers",
       "category": "Tech",
-      "why": "USB-rechargeable pocket warmers that heat up in seconds. A practical gift for anyone who's always cold, and they double as a power bank on many models.",
+      "why": "USB-rechargeable pocket warmers that heat up fast. A practical gift for anyone who's always cold.",
       "query": "rechargeable electric hand warmers 2 pack"
     },
     {
-      "name": "LANEIGE Lip Sleeping Mask Gift Set",
+      "name": "LANEIGE Lip Sleeping Mask",
       "category": "Beauty",
-      "why": "A holiday set of the cult-favorite overnight lip mask, one of the standout beauty deals in Amazon's Black Friday sale.",
-      "query": "LANEIGE Lip Sleeping Mask holiday gift set"
+      "why": "The overnight lip mask beauty editors keep calling the best stocking stuffer. Wakes up dry winter lips.",
+      "query": "LANEIGE Lip Sleeping Mask"
     },
     {
-      "name": "Starface Hydro-Star Salicylic Acid Pimple Patches",
+      "name": "Summer Fridays Jet Lag Hydrating Eye Patches",
       "category": "Beauty",
-      "why": "Cheerful star-shaped patches that calm breakouts overnight. A favorite stocking stuffer for teens.",
-      "query": "Starface Hydro-Star salicylic acid pimple patches"
+      "why": "Six pairs of cooling patches that refresh and de-puff tired eyes. A little spa moment in a gift box.",
+      "query": "Summer Fridays Jet Lag hydrating eye patches"
+    },
+    {
+      "name": "The Ordinary Serum Gift Set",
+      "category": "Beauty",
+      "why": "A bundle of the brand's best-selling serums for a simple glow routine. Great for the skincare fan.",
+      "query": "The Ordinary serum gift set"
     },
     {
       "name": "Grace & Stella Under Eye Serum Roller",
       "category": "Beauty",
-      "why": "A cooling roller that helps tired, puffy eyes look fresher. Tiny enough for a stocking.",
+      "why": "A cooling roller that helps tired, puffy eyes look fresher. Tiny enough for any stocking.",
       "query": "Grace and Stella under eye serum roller"
     },
     {
-      "name": "Hanes Originals Fleece Crewneck Sweatshirt",
-      "category": "Fashion",
-      "why": "A soft, classic sweatshirt in lots of colors that fits almost anyone on your list. Easy last-minute gift.",
-      "query": "Hanes Originals fleece crewneck sweatshirt"
+      "name": "Starface Hydro-Star Pimple Patches",
+      "category": "Beauty",
+      "why": "Cheerful star-shaped patches that calm breakouts overnight. A teen favorite.",
+      "query": "Starface Hydro-Star salicylic acid pimple patches"
     },
     {
-      "name": "Genuine Fred Neat & Novel Book Sponges (3-Pack)",
-      "category": "Kitchen",
-      "why": "Kitchen sponges shaped like little novels. A funny, useful gift for the book lover who does the dishes.",
-      "query": "Genuine Fred Neat and Novel book sponges"
-    },
-    {
-      "name": "Ecolution Micro-Pop Microwave Popcorn Popper",
-      "category": "Kitchen",
-      "why": "A glass bowl that pops kernels in the microwave with no bags or oil needed. Perfect for holiday movie nights.",
-      "query": "Ecolution Micro-Pop microwave popcorn popper"
-    },
-    {
-      "name": "Owala FreeSip Water Bottle (24 oz)",
-      "category": "Fitness",
-      "why": "The sip-or-swig insulated bottle that editors keep calling the easiest holiday gift, discounted for Cyber Week.",
-      "query": "Owala FreeSip 24 oz stainless steel water bottle"
-    },
-    {
-      "name": "Shashibo Magnetic Puzzle Cube",
+      "name": "Guess Who? Pokémon Edition",
       "category": "Toys",
-      "why": "A shape-shifting magnetic fidget cube that keeps kids and adults busy. A favorite stocking stuffer, on sale for Black Friday.",
-      "query": "Shashibo shape shifting magnetic puzzle cube"
+      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
+      "query": "Guess Who Pokemon Edition game"
+    },
+    {
+      "name": "Primal Hatch Megalodon Hatching Shark Egg",
+      "category": "Toys",
+      "why": "Kids help a baby megalodon break out of its egg. The follow-up to last year's sold-out hatching dino.",
+      "query": "Primal Hatch Megalodon hatching shark egg"
+    },
+    {
+      "name": "PicassoTiles 100-Piece Magnetic Tiles",
+      "category": "Toys",
+      "why": "A big bucket of magnetic building tiles for castles, rockets and towers. Screen-free play that lasts well past Christmas.",
+      "query": "PicassoTiles 100 piece magnetic tiles"
+    },
+    {
+      "name": "CATAN On The Road Card Game",
+      "category": "Toys",
+      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
+      "query": "CATAN On The Road card game"
     },
     {
       "name": "LEGO Snowman Ornaments",
       "category": "Toys",
-      "why": "A small LEGO build that doubles as a tree ornament and fits in a stocking. On sale for Black Friday.",
+      "why": "Build-your-own snowman ornaments for the tree. A festive little project for kids and adult LEGO fans.",
       "query": "LEGO snowman ornaments"
-    },
-    {
-      "name": "Flip 7 With a Vengeance Card Game",
-      "category": "Toys",
-      "why": "A fast push-your-luck card game for family game nights over the holidays. Small enough for a stocking.",
-      "query": "Flip 7 With a Vengeance card game"
-    },
-    {
-      "name": "Liar's UNO Card Game",
-      "category": "Toys",
-      "why": "A bluffing twist on the classic that gets the whole family laughing. Small enough to fit in a stocking.",
-      "query": "Liar's UNO card game"
     }
-  ],
-  "look": "holiday"
+  ]
 }
