@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en" data-look="holiday">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcy's Finds · Holiday Gift Shop</title>
+<meta name="description" content="Marcy's Finds: the season's top toys, tech and beauty gifts on Amazon, refreshed every other day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --hero: #0f3b2c; --hero-2: #082419; --hero-ink: #fbf3e4; --hero-muted: #cfe0d2;
+  --accent: #c8102e; --accent-ink: #ffffff; --alt: #1f6b4d; --gold: #f2c14e; --gold-ink: #2a1a05;
+  --paper: #fbf3e4; --card: #fffaf1; --ink: #1d140f; --muted: #6b5a4c; --line: #ead9bf;
+  --display: "Playfair Display", Georgia, serif; --heavy: "Archivo Black", "Arial Black", sans-serif;
+  --body: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+:root[data-look="blackfriday"] { --hero: #121212; --hero-2: #000000; --hero-ink: #fff8e6; --hero-muted: #d8cfb8; --accent: #e11d2e; --accent-ink: #fff; --alt: #2a2a2a; --gold: #f5d77a; --gold-ink: #1a1405; --paper: #f3efe6; --card: #ffffff; --ink: #111111; --muted: #5b564c; --line: #ddd5c4; }
+:root[data-look="winter"] { --hero: #12305a; --hero-2: #0a1c38; --hero-ink: #f1f7fd; --hero-muted: #c4d8ee; --accent: #2f6fb3; --accent-ink: #fff; --alt: #5d8fc4; --gold: #dfeaf6; --gold-ink: #0f2340; --paper: #eef4f9; --card: #ffffff; --ink: #0f2340; --muted: #4f6478; --line: #d3e1ec; }
+:root[data-look="peppermint"] { --hero: #b3122e; --hero-2: #860a20; --hero-ink: #fff7f7; --hero-muted: #ffd9de; --accent: #12805f; --accent-ink: #fff; --alt: #c8102e; --gold: #ffffff; --gold-ink: #860a20; --paper: #fff6f5; --card: #ffffff; --ink: #2b1316; --muted: #7a5a5e; --line: #f2d6d6; }
+:root[data-look="cocoa"] { --hero: #3a2216; --hero-2: #24130b; --hero-ink: #fbefe1; --hero-muted: #e3cdb6; --accent: #b5562b; --accent-ink: #fff; --alt: #7a4426; --gold: #e8b46b; --gold-ink: #2b1606; --paper: #f6ecdf; --card: #fffaf3; --ink: #2e1d14; --muted: #74594a; --line: #e5d3c0; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: color-mix(in srgb, var(--hero-2) 88%, #000); --card: color-mix(in srgb, var(--hero) 55%, #111); --ink: #f6efe4; --muted: #cbbfae; --line: rgba(255, 255, 255, .13); color-scheme: dark; }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.55 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Ticker */
+.ticker { background: var(--accent); color: var(--accent-ink); overflow: hidden; white-space: nowrap; font: 600 13px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; }
+.ticker .track { display: inline-flex; gap: 40px; padding: 11px 0; }
+.ticker span::after { content: "✦"; margin-left: 40px; color: var(--gold); }
+:root[data-look="peppermint"] .ticker span::after { color: #fff; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; color: var(--hero-ink);
+  background:
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 14%, rgba(255,255,255,.6), transparent 60%),
+    radial-gradient(1px 1px at 55% 40%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(1.5px 1.5px at 30% 70%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1px 1px at 90% 62%, rgba(255,255,255,.6), transparent 60%),
+    radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--gold) 22%, transparent), transparent 55%),
+    linear-gradient(160deg, var(--hero), var(--hero-2));
+  padding: 0 0 110px; }
+.lights { position: relative; height: 40px; }
+.lights::before { content: ""; position: absolute; left: -2%; right: -2%; top: -20px; height: 34px; border-bottom: 2px solid rgba(0,0,0,.45); border-radius: 0 0 50% 50% / 0 0 18px 18px; }
+.lights .row { position: absolute; inset: 0; display: flex; justify-content: space-around; }
+.lights i { display: block; width: 11px; height: 17px; border-radius: 50% 50% 45% 45%; margin-top: var(--y, 8px); position: relative; background: var(--c); box-shadow: 0 0 14px 3px var(--c); }
+.lights i::before { content: ""; position: absolute; left: 2.5px; top: -4px; width: 6px; height: 5px; background: #3a3a30; border-radius: 2px; }
+.hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; padding-top: 34px; }
+.kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 13px/1 var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; }
+.kicker::before { content: ""; width: 34px; height: 2px; background: var(--gold); }
+h1 { font: 900 clamp(58px, 10.5vw, 138px)/.88 var(--display); letter-spacing: -.02em; margin: 0; }
+h1 em { display: block; font-style: italic; color: var(--gold); }
+h1 .star { display: inline-block; font-size: .32em; vertical-align: top; margin-left: .15em; color: var(--gold); font-style: normal; }
+.lede { font-size: clamp(17px, 1.6vw, 20px); color: var(--hero-muted); max-width: 46ch; margin: 22px 0 0; }
+.stamp { margin-top: 16px; font: 600 12px/1.4 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--hero-muted); }
+.stamp b { color: var(--gold); font-weight: 700; }
+
+.count { justify-self: end; text-align: center; width: min(320px, 100%); aspect-ratio: 1; border-radius: 50%; display: grid; place-content: center; position: relative;
+  background: radial-gradient(circle at 50% 38%, color-mix(in srgb, var(--accent) 90%, #fff 10%), var(--accent) 60%, color-mix(in srgb, var(--accent) 70%, #000));
+  color: var(--accent-ink); box-shadow: 0 0 0 8px var(--gold), 0 0 0 14px color-mix(in srgb, var(--gold) 25%, transparent), 0 30px 60px -20px rgba(0,0,0,.6); }
+.count::before { content: ""; position: absolute; top: -26px; left: 50%; width: 40px; height: 30px; transform: translateX(-50%); background: var(--gold); border-radius: 6px 6px 3px 3px; }
+.count::after { content: ""; position: absolute; top: -44px; left: 50%; width: 26px; height: 26px; transform: translateX(-50%); border: 4px solid var(--gold); border-radius: 50%; }
+.count .num { font: 400 clamp(84px, 11vw, 132px)/.9 var(--heavy); }
+.count .lbl { font: 700 13px/1.3 var(--body); letter-spacing: .2em; text-transform: uppercase; margin-top: 6px; }
+.count .sub { font: italic 700 18px/1.2 var(--display); color: var(--gold); margin-top: 8px; }
+:root[data-look="peppermint"] .count { background: radial-gradient(circle at 50% 38%, #fff, #fff 60%, #f3e2e2); color: var(--hero-2); }
+:root[data-look="peppermint"] .count .sub { color: var(--accent); }
+
+.searchbar { margin-top: 28px; display: flex; gap: 10px; max-width: 620px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); padding: 8px; border-radius: 16px; backdrop-filter: blur(4px); }
+.searchbar input { flex: 1; min-width: 0; font: 500 16px var(--body); padding: 13px 14px; border-radius: 10px; border: 0; background: #fff; color: #1d140f; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; font: 700 15px/1 var(--body); background: var(--accent); color: var(--accent-ink); border-radius: 10px; padding: 14px 18px; white-space: nowrap; border: 0; }
+.searchbar .btn { background: var(--gold); color: var(--gold-ink); }
+:root[data-look="peppermint"] .searchbar .btn { background: var(--accent); color: #fff; }
+
+/* Jump tiles */
+.jump { position: relative; z-index: 2; margin-top: -64px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.jump a { display: grid; gap: 4px; justify-items: start; text-decoration: none; background: var(--card); color: var(--ink); border-radius: 18px; padding: 18px 20px; border: 2px solid var(--line); box-shadow: 0 18px 34px -22px rgba(0,0,0,.55); }
+.jump a:hover { border-color: var(--gold); }
+.jump .ic { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: var(--accent); color: var(--accent-ink); }
+.jump .ic svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.jump strong { font: 900 22px/1.1 var(--display); margin-top: 8px; }
+.jump span { color: var(--muted); font-size: 14px; }
+
+/* Section heads */
+section { scroll-margin-top: 20px; }
+.head { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; margin: 72px 0 24px; padding-bottom: 18px; border-bottom: 6px solid transparent; border-image: repeating-linear-gradient(-45deg, var(--accent) 0 12px, var(--card) 12px 18px, var(--alt) 18px 30px, var(--card) 30px 36px) 6; }
+.head .eyebrow { font: 700 13px/1 var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+.head h2 { font: 900 clamp(38px, 5.4vw, 64px)/.95 var(--display); margin: 0; letter-spacing: -.01em; }
+.head h2 em { color: var(--accent); }
+.head p.side { margin: 0; color: var(--muted); max-width: 40ch; }
+:root[data-look="peppermint"] .head h2 em { color: var(--hero); }
+
+/* Spotlight */
+.big3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.spot { position: relative; display: grid; grid-template-rows: auto 1fr; text-decoration: none; color: var(--hero-ink); background: linear-gradient(165deg, var(--hero), var(--hero-2)); border-radius: 22px; overflow: hidden; min-height: 330px; }
+.spot .rank { position: absolute; right: 16px; top: 4px; font: italic 900 120px/1 var(--display); color: var(--gold); opacity: .95; }
+.spot .tag { justify-self: start; margin: 22px 0 0 22px; font: 700 12px/1 var(--body); letter-spacing: .16em; text-transform: uppercase; background: var(--gold); color: var(--gold-ink); padding: 8px 12px; border-radius: 999px; }
+.spot .inner { align-self: end; padding: 22px; display: grid; gap: 10px; }
+.spot .ic { width: 64px; height: 64px; }
+.spot .ic svg { width: 64px; height: 64px; fill: none; stroke: var(--gold); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.spot h3 { margin: 0; font: 900 28px/1.08 var(--display); }
+.spot p { margin: 0; color: var(--hero-muted); }
+.spot .go { margin-top: 6px; justify-self: start; }
+
+/* Product cards */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { display: grid; grid-template-rows: auto 1fr; background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.wrapart { position: relative; height: 150px; display: grid; place-items: center;
+  background: repeating-linear-gradient(-45deg, var(--a) 0 16px, color-mix(in srgb, var(--a) 82%, #fff) 16px 32px); }
+.wrapart::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 16px; transform: translateX(-50%); background: var(--gold); box-shadow: inset 0 0 0 2px rgba(0,0,0,.08); }
+.wrapart::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 16px; transform: translateY(-50%); background: var(--gold); box-shadow: inset 0 0 0 2px rgba(0,0,0,.08); }
+.wrapart .badge { position: relative; z-index: 1; width: 78px; height: 78px; border-radius: 50%; background: var(--card); display: grid; place-items: center; box-shadow: 0 8px 20px -8px rgba(0,0,0,.5); border: 4px solid var(--gold); }
+.wrapart .badge svg { width: 40px; height: 40px; fill: none; stroke: var(--a); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.wrapart .no { position: absolute; z-index: 1; left: 14px; top: 12px; font: 400 15px/1 var(--heavy); background: var(--card); color: var(--ink); padding: 8px 11px; border-radius: 10px; }
+.card .body { padding: 18px 20px 20px; display: grid; gap: 10px; align-content: start; }
+.card h3 { margin: 0; font: 900 22px/1.15 var(--display); }
+.card p { margin: 0; color: var(--muted); }
+.card .btn { margin-top: 6px; justify-self: start; }
+.card:nth-child(3n+1) .wrapart { --a: var(--accent); }
+.card:nth-child(3n+2) .wrapart { --a: var(--alt); }
+.card:nth-child(3n) .wrapart { --a: var(--hero); }
+
+/* Gift sets */
+.sets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.set { position: relative; display: grid; gap: 6px; align-content: start; text-decoration: none; padding: 40px 18px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.set::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 10px; background: var(--accent); }
+.set::after { content: "🎀"; position: absolute; top: 2px; right: 12px; font-size: 26px; }
+.set .for { font: 700 11px/1.2 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.set strong { font: 900 18px/1.2 var(--display); }
+.set p { margin: 0; font-size: 14px; color: var(--muted); }
+.set .go { font-weight: 700; font-size: 14px; color: var(--accent); margin-top: 4px; }
+.setmore { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.btn.ghost { background: transparent; color: var(--ink); border: 2px dashed var(--alt); }
+
+/* Charts & budget */
+.band { margin-top: 80px; background: linear-gradient(160deg, var(--hero), var(--hero-2)); color: var(--hero-ink); padding: 10px 0 56px; }
+.band .head { border-image: repeating-linear-gradient(-45deg, var(--gold) 0 12px, transparent 12px 24px) 6; }
+.band .head h2 em, .band .head .eyebrow { color: var(--gold); }
+.band .head p.side { color: var(--hero-muted); }
+.shelves { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.shelf { display: grid; gap: 4px; text-decoration: none; padding: 16px 18px; border-radius: 14px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); }
+.shelf:hover { border-color: var(--gold); }
+.shelf strong { font: 900 18px/1.2 var(--display); }
+.shelf span { color: var(--hero-muted); font-size: 14px; }
+.budget { display: flex; flex-wrap: wrap; gap: 10px; }
+.budget a { text-decoration: none; padding: 11px 16px; border-radius: 999px; font-weight: 600; background: var(--gold); color: var(--gold-ink); }
+.budget a b { margin-left: 6px; opacity: .75; }
+:root[data-look="peppermint"] .budget a { background: #fff; color: var(--hero-2); }
+
+footer { padding: 36px 0 60px; color: var(--muted); font-size: 14px; }
+footer strong { color: var(--ink); }
+
+/* Snow */
+.snow { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
+.snow span { position: absolute; top: -14px; left: var(--x); font-size: var(--s); color: #fff; text-shadow: 0 0 3px rgba(60,80,110,.55); opacity: .9; }
+:root:not(.festive) .lights, :root:not(.festive) .snow, :root:not(.festive) .count { display: none; }
+:root:not(.festive) .hero-grid { grid-template-columns: 1fr; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .ticker .track { animation: tick 40s linear infinite; }
+  .lights i { animation: twinkle 2.4s ease-in-out infinite; animation-delay: var(--d); }
+  .snow span { animation: fall var(--t) linear infinite; animation-delay: var(--dl); }
+  .card, .spot, .set, .jump a { transition: transform .18s ease, box-shadow .18s ease; }
+  .card:hover, .spot:hover, .set:hover, .jump a:hover { transform: translateY(-4px) rotate(-.3deg); box-shadow: 0 22px 40px -24px rgba(0,0,0,.6); }
+}
+@media (prefers-reduced-motion: reduce) { .snow { display: none; } }
+@keyframes tick { to { transform: translateX(-50%); } }
+@keyframes twinkle { 50% { opacity: .3; box-shadow: none; } }
+@keyframes fall { 0% { transform: translate(0, 0) rotate(0); } 50% { transform: translate(18px, 52vh) rotate(180deg); } 100% { transform: translate(-10px, 106vh) rotate(360deg); } }
+
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .count { justify-self: start; width: 230px; margin-top: 30px; }
+  .jump { grid-template-columns: repeat(2, 1fr); }
+  .big3, .grid { grid-template-columns: repeat(2, 1fr); }
+  .sets, .shelves { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 620px) {
+  .wrap { width: calc(100% - 28px); }
+  .hero { padding-bottom: 90px; }
+  .count { width: 220px; }
+  .count .lbl { font-size: 11px; letter-spacing: .14em; }
+  .count .sub { font-size: 15px; }
+  .searchbar { flex-direction: column; }
+  .big3, .grid, .sets { grid-template-columns: 1fr; }
+  .jump a { padding: 14px; }
+  .jump strong { font-size: 19px; }
+  .jump span { display: none; }
+  .spot { min-height: 280px; }
+  .spot .rank { font-size: 96px; }
+}
+</style>
+</head>
+<body>
+<div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+<header class="hero">
+  <div class="lights" aria-hidden="true"><div class="row" id="lights"></div></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker" id="kicker">Holiday Gift Shop</p>
+      <h1>Marcy's <em>Finds<span class="star" aria-hidden="true">✦</span></em></h1>
+      <p class="lede" id="lede">The season's top toys, tech and beauty gifts on Amazon, hand-picked from the best-seller charts and refreshed every other day.</p>
+      <p class="stamp">Last update <b id="updated">Dec 8, 2026</b></p>
+      <div class="searchbar" role="search">
+        <label for="amzq" class="vh">Search all of Amazon</label>
+        <input id="amzq" type="search" placeholder="Search all of Amazon, e.g. &quot;kids snow boots&quot;" autocomplete="off" enterkeyhint="search">
+        <a class="btn" id="amzgo" href="https://www.amazon.com/?tag=marcy02ff-20" target="_blank" rel="sponsored noopener">Search Amazon →</a>
+      </div>
+    </div>
+    <div class="count" id="count" aria-live="polite">
+      <div class="num" id="countNum">17</div>
+      <div class="lbl" id="countLbl">days to Christmas</div>
+      <div class="sub" id="countSub">Shop early, wrap happy</div>
+    </div>
+  </div>
+</header>
+
+<div class="snow" id="snow" aria-hidden="true"></div>
+
+<main class="wrap">
+  <nav class="jump" aria-label="Jump to a gift section">
+    <a href="#toys"><span class="ic" data-icon="Toys"></span><strong>Top Toys</strong><span>Kids' wish-list hits</span></a>
+    <a href="#tech"><span class="ic" data-icon="Tech"></span><strong>Top Tech</strong><span>Gadgets under the tree</span></a>
+    <a href="#beauty"><span class="ic" data-icon="Beauty"></span><strong>Top Beauty</strong><span>Glow-up gifts</span></a>
+    <a href="#sets"><span class="ic" data-icon="Gift"></span><strong>Gift Sets</strong><span>Boxed and ready to wrap</span></a>
+  </nav>
+
+  <section id="big3">
+    <div class="head"><div><p class="eyebrow">This week's</p><h2>The <em>Big 3</em></h2></div><p class="side" id="roundNote"></p></div>
+    <div class="big3" id="big3list"></div>
+  </section>
+
+  <section id="toys">
+    <div class="head"><div><p class="eyebrow">Wish-list winners</p><h2>Top <em>Toys</em></h2></div><p class="side">What kids are asking Santa for this year.</p></div>
+    <div class="grid" data-cat="Toys"></div>
+  </section>
+
+  <section id="tech">
+    <div class="head"><div><p class="eyebrow">Gadgets they'll actually use</p><h2>Top <em>Tech</em></h2></div><p class="side">Smart, small and easy to wrap.</p></div>
+    <div class="grid" data-cat="Tech"></div>
+  </section>
+
+  <section id="beauty">
+    <div class="head"><div><p class="eyebrow">For the glow-getter</p><h2>Top <em>Beauty</em></h2></div><p class="side">Stocking stuffers and self-care favorites.</p></div>
+    <div class="grid" data-cat="Beauty"></div>
+  </section>
+
+  <section id="more" hidden>
+    <div class="head"><div><p class="eyebrow">Also selling fast</p><h2>More <em>top finds</em></h2></div></div>
+    <div class="grid" data-cat="*"></div>
+  </section>
+
+  <section id="sets">
+    <div class="head"><div><p class="eyebrow">Ready to gift</p><h2>Beauty <em>gift sets</em></h2></div><p class="side">Boxed and ready to wrap. Tap to see today's price.</p></div>
+    <div class="sets" id="setlist"></div>
+    <div class="setmore" id="setmore"></div>
+  </section>
+</main>
+
+<div class="band">
+  <div class="wrap">
+    <section>
+      <div class="head"><div><p class="eyebrow">Updated hourly by Amazon</p><h2>Live <em>best-seller</em> charts</h2></div><p class="side">See what's selling fastest right now, in every department.</p></div>
+      <div class="shelves" id="shelves"></div>
+    </section>
+    <section>
+      <div class="head"><div><p class="eyebrow">Budget-friendly</p><h2>Gifts <em>under $25</em></h2></div><p class="side">Amazon search, filtered to $25 and below.</p></div>
+      <div class="budget" id="budget"></div>
+    </section>
+  </div>
+</div>
+
+<footer class="wrap">
+  <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong> Links on this page are affiliate links; buying through them costs you nothing extra.</p>
+  <p>Prices and availability change often. Check the current price on Amazon before you buy.</p>
+</footer>
+
+<script type="application/json" id="fallback">__FALLBACK__</script>
+<script>
+const TAG = "marcy02ff-20";
+const amz = (path) => `https://www.amazon.com${path}${path.includes("?") ? "&" : "?"}tag=${TAG}`;
+const search = (q, extra = "") => amz(`/s?k=${encodeURIComponent(q)}${extra}`);
+const LINK = { target: "_blank", rel: "sponsored noopener" };
+
+const GIFTSETS = [
+  ["For the body-care lover", "Sol de Janeiro Jet Set", "Travel-size cream, body wash and mist in the cult-favorite scent, packed in a gift pouch.", "Sol de Janeiro Jet Set gift set"],
+  ["For dry winter lips", "LANEIGE Lip Sleeping Mask Gift Set", "The overnight lip mask everyone asks for, in a festive holiday set of flavors.", "LANEIGE Lip Sleeping Mask holiday gift set"],
+  ["For the stocking", "Burt's Bees Lip Balm Gift Set", "A handful of classic balms in a holiday box. An easy grab for coworkers, teachers and neighbors.", "Burt's Bees lip balm holiday gift set"],
+  ["For Mom or Grandma", "L'Occitane Hand Cream Gift Set", "Rich French hand creams in a pretty box. Feels luxe without the luxe price.", "L'Occitane hand cream gift set"],
+  ["For the skincare fan", "The Ordinary Serum Gift Set", "A starter bundle of the brand's best-selling serums for a simple glow routine.", "The Ordinary serum gift set"],
+  ["For the nail polish lover", "OPI Holiday Mini Nail Lacquer Set", "Mini bottles in this season's festive shades. Fun for a gift exchange too.", "OPI holiday mini nail lacquer gift set"],
+  ["For the makeup beginner", "Real Techniques Everyday Essentials Set", "Soft, easy-to-use brushes for foundation, blush and eyes, plus a sponge.", "Real Techniques Everyday Essentials brush set"],
+  ["For him", "Every Man Jack Gift Set", "Sandalwood beard oil, wash and body care in a ready-to-wrap box.", "Every Man Jack sandalwood gift set men"]
+];
+const SETMORE = [["Shop all beauty gift sets under $25", "beauty gift sets for women", "&rh=p_36%3A-2500"], ["Men's grooming gift sets", "men's grooming gift set", ""], ["Self-care gift baskets", "spa gift basket for women", ""]];
+const SHELVES = [
+  ["Best Sellers", "Top 100 across every department", "/gp/bestsellers/"],
+  ["Movers & Shakers", "Biggest sales-rank jumps today", "/gp/movers-and-shakers/"],
+  ["Today's Deals", "Lightning and daily deals", "/deals"],
+  ["Most Gifted", "What people are giving right now", "/gp/most-gifted/"],
+  ["Toys & Games", "Best sellers", "/gp/bestsellers/toys-and-games/"],
+  ["Electronics", "Best sellers", "/gp/bestsellers/electronics/"],
+  ["Beauty", "Best sellers", "/gp/bestsellers/beauty/"],
+  ["Hot New Releases", "Fastest-selling new arrivals", "/gp/new-releases/"]
+];
+const BUDGET = ["stocking stuffers", "toys for kids", "tech gadgets", "beauty gifts", "gifts for men", "gifts for women", "white elephant gifts", "pet toys"];
+const TICKER = ["Top Toys", "Top Tech", "Top Beauty", "Ready-to-gift sets", "Refreshed every other day", "Tap any gift to see today's price on Amazon"];
+
+const ICONS = {
+  Tech: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3"/><path d="M12.5 7.5l-2 3.5h3l-2 3.5"/>',
+  Beauty: '<path d="M9 21h6V12H9z"/><path d="M9.5 12V9l2.5-5 2.5 5v3"/><path d="M19 4l.6 1.4L21 6l-1.4.6L19 8l-.6-1.4L17 6l1.4-.6z"/>',
+  Home: '<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  Kitchen: '<path d="M4 10h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M2 10h20"/><path d="M9 6c0-1 1-1 1-2M13 6c0-1 1-1 1-2"/>',
+  Fashion: '<path d="M8.5 3.5L4 6l1.5 4.5 2-1V20.5h9V9.5l2 1L20 6l-4.5-2.5"/><path d="M8.5 3.5a3.5 3.5 0 0 0 7 0"/>',
+  Food: '<rect x="4" y="6" width="16" height="12" rx="1.5"/><path d="M4 10h16M4 14h16M9.3 6v12M14.7 6v12"/>',
+  Fitness: '<path d="M10 2.5h4v2.5h-4z"/><path d="M9 5h6l1 3v12.5a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8z"/><path d="M8 12h8"/>',
+  Pets: '<circle cx="7" cy="9" r="1.8"/><circle cx="11" cy="6" r="1.8"/><circle cx="15.5" cy="7" r="1.8"/><circle cx="18" cy="11" r="1.8"/><path d="M8 17c0-3 2-5 4.5-5S17 14 17 17c0 2-2 2.5-4.5 2.5S8 19 8 17z"/>',
+  Toys: '<path d="M10 3.5h4v2a2 2 0 1 1 0 4v.5h4v4h-.5a2 2 0 1 0 0 4h.5v2.5H6V10h4v-.5a2 2 0 1 1 0-4z"/>',
+  Travel: '<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2.5"/><path d="M8 7.5v12M16 7.5v12"/>',
+  Gift: '<rect x="3.5" y="9" width="17" height="11.5" rx="1"/><path d="M2.5 9h19v3.5h-19zM12 9v11.5"/><path d="M12 9c-1.5-3-5-4.5-5-2s3 2 5 2zM12 9c1.5-3 5-4.5 5-2s-3 2-5 2z"/>'
+};
+const svg = (c) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[c] || ICONS.Gift}</svg>`;
+function el(tag, attrs = {}, text) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text != null) n.textContent = text;
+  return n;
+}
+function fmtDate(iso) {
+  const d = new Date(iso + "T12:00:00");
+  return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+const MAIN = ["Toys", "Tech", "Beauty"];
+const href = (p) => p.url || search(p.query || p.name);
+
+function card(p, i) {
+  const c = el("article", { class: "card" });
+  const a = el("div", { class: "wrapart" });
+  a.innerHTML = `<span class="badge">${svg(p.category)}</span>`;
+  a.appendChild(el("span", { class: "no" }, "#" + (i + 1)));
+  c.appendChild(a);
+  const b = el("div", { class: "body" });
+  b.appendChild(el("h3", {}, p.name));
+  b.appendChild(el("p", {}, p.why));
+  b.appendChild(el("a", { class: "btn", href: href(p), ...LINK }, "See it on Amazon →"));
+  c.appendChild(b);
+  return c;
+}
+function apply(d) {
+  if (!d || !Array.isArray(d.picks)) return;
+  const LOOKS = ["holiday", "blackfriday", "winter", "peppermint", "cocoa"];
+  document.documentElement.dataset.look = LOOKS.includes(d.look) ? d.look : "holiday";
+  document.getElementById("updated").textContent = fmtDate(d.updated);
+  document.getElementById("roundNote").textContent = d.round_note || "";
+  document.querySelectorAll(".grid[data-cat]").forEach(g => {
+    const cat = g.dataset.cat;
+    const list = cat === "*" ? d.picks.filter(p => !MAIN.includes(p.category)) : d.picks.filter(p => p.category === cat);
+    g.textContent = "";
+    list.forEach((p, i) => g.appendChild(card(p, i)));
+    const sec = g.closest("section");
+    if (cat === "*") sec.hidden = list.length === 0; else sec.hidden = list.length === 0;
+  });
+  let spots = d.picks.filter(p => p.spotlight);
+  if (spots.length < 3) MAIN.forEach(c => { const p = d.picks.find(x => x.category === c && !spots.includes(x)); if (p && spots.length < 3) spots.push(p); });
+  if (spots.length < 3) d.picks.forEach(p => { if (spots.length < 3 && !spots.includes(p)) spots.push(p); });
+  const big = document.getElementById("big3list"); big.textContent = "";
+  spots.slice(0, 3).forEach((p, i) => {
+    const a = el("a", { class: "spot", href: href(p), ...LINK });
+    a.appendChild(el("span", { class: "rank", "aria-hidden": "true" }, String(i + 1)));
+    a.appendChild(el("span", { class: "tag" }, "Top " + p.category));
+    const inner = el("div", { class: "inner" });
+    const ic = el("div", { class: "ic" }); ic.innerHTML = svg(p.category); inner.appendChild(ic);
+    inner.appendChild(el("h3", {}, p.name));
+    inner.appendChild(el("p", {}, p.why));
+    inner.appendChild(el("span", { class: "btn go" }, "See it on Amazon →"));
+    a.appendChild(inner); big.appendChild(a);
+  });
+}
+function renderStatic() {
+  const t = document.getElementById("ticker");
+  [...TICKER, ...TICKER, ...TICKER, ...TICKER].forEach(s => t.appendChild(el("span", {}, s)));
+  document.querySelectorAll("[data-icon]").forEach(n => n.innerHTML = svg(n.dataset.icon));
+  const s = document.getElementById("setlist");
+  GIFTSETS.forEach(([who, name, why, q]) => {
+    const a = el("a", { class: "set", href: search(q), ...LINK });
+    a.appendChild(el("span", { class: "for" }, who)); a.appendChild(el("strong", {}, name));
+    a.appendChild(el("p", {}, why)); a.appendChild(el("span", { class: "go" }, "See it on Amazon →"));
+    s.appendChild(a);
+  });
+  const m = document.getElementById("setmore");
+  SETMORE.forEach(([t2, q, x], i) => m.appendChild(el("a", { class: i ? "btn ghost" : "btn", href: search(q, x), ...LINK }, t2)));
+  const sh = document.getElementById("shelves");
+  SHELVES.forEach(([t2, d2, path]) => { const a = el("a", { class: "shelf", href: amz(path), ...LINK }); a.appendChild(el("strong", {}, t2)); a.appendChild(el("span", {}, d2)); sh.appendChild(a); });
+  const b = document.getElementById("budget");
+  BUDGET.forEach(q => { const a = el("a", { href: search(q, "&rh=p_36%3A-2500"), ...LINK }, q); a.appendChild(el("b", {}, "≤$25")); b.appendChild(a); });
+  const q = document.getElementById("amzq"), go = document.getElementById("amzgo");
+  const sync = () => { const v = q.value.trim(); go.href = v ? search(v) : amz("/"); };
+  q.addEventListener("input", sync);
+  q.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); sync(); go.click(); } });
+}
+function season() {
+  const now = new Date(), y = now.getFullYear(), m = now.getMonth(), d = now.getDate();
+  const inSeason = (m === 10 && d >= 15) || m === 11 || (m === 0 && d <= 6);
+  if (!inSeason) { document.getElementById("kicker").textContent = "Gift Shop"; return; }
+  document.documentElement.classList.add("festive");
+  const colors = ["#ff3b3b", "#ffd23f", "#3ddc84", "#3fa9ff", "#ff9f1c", "#ff5fa2"];
+  const row = document.getElementById("lights"), n = Math.max(12, Math.round(window.innerWidth / 44));
+  for (let i = 0; i < n; i++) {
+    const b = document.createElement("i"), t = i / (n - 1);
+    b.style.setProperty("--c", colors[i % colors.length]);
+    b.style.setProperty("--y", (4 + Math.sin(t * Math.PI) * 11).toFixed(1) + "px");
+    b.style.setProperty("--d", ((i * 0.37) % 2.4).toFixed(2) + "s");
+    row.appendChild(b);
+  }
+  const snow = document.getElementById("snow"), flakes = ["❄", "❅", "❆", "•"];
+  for (let i = 0; i < 34; i++) {
+    const f = el("span", {}, flakes[i % 4]);
+    f.style.setProperty("--x", (Math.random() * 100).toFixed(1) + "%");
+    f.style.setProperty("--s", (8 + Math.random() * 13).toFixed(0) + "px");
+    f.style.setProperty("--t", (9 + Math.random() * 10).toFixed(1) + "s");
+    f.style.setProperty("--dl", (-Math.random() * 18).toFixed(1) + "s");
+    snow.appendChild(f);
+  }
+  const days = Math.round((new Date(y, 11, 25) - new Date(y, m, d)) / 86400000);
+  const num = document.getElementById("countNum"), lbl = document.getElementById("countLbl"), sub = document.getElementById("countSub");
+  if (days > 1) { num.textContent = days; lbl.textContent = "days to Christmas"; sub.textContent = days <= 10 ? "Check delivery dates!" : "Shop early, wrap happy"; }
+  else if (days === 1) { num.textContent = "1"; lbl.textContent = "day to Christmas"; sub.textContent = "Last-minute magic"; }
+  else if (days === 0) { num.textContent = "🎄"; lbl.textContent = "Merry Christmas"; sub.textContent = "Enjoy the day!"; }
+  else { num.textContent = "✦"; lbl.textContent = "Happy New Year"; sub.textContent = "Fresh finds ahead"; }
+}
+renderStatic();
+season();
+try { apply(JSON.parse(document.getElementById("fallback").textContent)); } catch (e) {}
+fetch("picks.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(apply).catch(() => {});
+</script>
+</body>
+</html>
