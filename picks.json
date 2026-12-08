@@ -1,13 +1,51 @@
 {
-  "updated": "2026-12-07",
-  "look": "blackfriday",
-  "round_note": "This round goes all in on the season's top toys, tech and beauty gifts, 18 days before Christmas.",
+  "updated": "2026-12-08",
+  "look": "holiday",
+  "round_note": "The season's top picks in toys, tech and beauty, 17 days before Christmas.",
   "picks": [
+    {
+      "name": "Guess Who? Pokémon Edition",
+      "category": "Toys",
+      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
+      "query": "Guess Who Pokemon Edition game",
+      "spotlight": true
+    },
+    {
+      "name": "Primal Hatch Megalodon Hatching Shark Egg",
+      "category": "Toys",
+      "why": "Kids help a baby megalodon break out of its egg. The follow-up to last year's sold-out hatching dino.",
+      "query": "Primal Hatch Megalodon hatching shark egg"
+    },
+    {
+      "name": "PicassoTiles 100-Piece Magnetic Tiles",
+      "category": "Toys",
+      "why": "A big bucket of magnetic building tiles for castles, rockets and towers. Screen-free play that lasts well past Christmas.",
+      "query": "PicassoTiles 100 piece magnetic tiles"
+    },
+    {
+      "name": "CATAN On The Road Card Game",
+      "category": "Toys",
+      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
+      "query": "CATAN On The Road card game"
+    },
+    {
+      "name": "Flip 7 With a Vengeance Card Game",
+      "category": "Toys",
+      "why": "A fast, push-your-luck card game the whole family can learn in minutes. Fits right in a stocking.",
+      "query": "Flip 7 With a Vengeance card game"
+    },
+    {
+      "name": "LEGO Snowman Ornaments",
+      "category": "Toys",
+      "why": "Build-your-own snowman ornaments for the tree. A festive little project for kids and adult LEGO fans.",
+      "query": "LEGO snowman ornaments"
+    },
     {
       "name": "Amazon Echo Dot (5th Gen)",
       "category": "Tech",
       "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
-      "query": "Amazon Echo Dot 5th Gen"
+      "query": "Amazon Echo Dot 5th Gen",
+      "spotlight": true
     },
     {
       "name": "JBL Go 5 Portable Speaker",
@@ -34,16 +72,17 @@
       "query": "Anker Nano travel adapter 5-in-1"
     },
     {
-      "name": "Rechargeable Electric Hand Warmers",
+      "name": "Amazon Smart Plug",
       "category": "Tech",
-      "why": "USB-rechargeable pocket warmers that heat up fast. A practical gift for anyone who's always cold.",
-      "query": "rechargeable electric hand warmers 2 pack"
+      "why": "Put the tree lights or coffee maker on a timer and control them with Alexa. An easy, low-cost first smart-home gift.",
+      "query": "Amazon Smart Plug"
     },
     {
       "name": "LANEIGE Lip Sleeping Mask",
       "category": "Beauty",
       "why": "The overnight lip mask beauty editors keep calling the best stocking stuffer. Wakes up dry winter lips.",
-      "query": "LANEIGE Lip Sleeping Mask"
+      "query": "LANEIGE Lip Sleeping Mask",
+      "spotlight": true
     },
     {
       "name": "Summer Fridays Jet Lag Hydrating Eye Patches",
@@ -58,6 +97,12 @@
       "query": "The Ordinary serum gift set"
     },
     {
+      "name": "Tweezerman Slant Tweezer",
+      "category": "Beauty",
+      "why": "The precise, long-lasting tweezer everyone ends up loving, and the brand sharpens it for free.",
+      "query": "Tweezerman slant tweezer"
+    },
+    {
       "name": "Grace & Stella Under Eye Serum Roller",
       "category": "Beauty",
       "why": "A cooling roller that helps tired, puffy eyes look fresher. Tiny enough for any stocking.",
@@ -68,36 +113,6 @@
       "category": "Beauty",
       "why": "Cheerful star-shaped patches that calm breakouts overnight. A teen favorite.",
       "query": "Starface Hydro-Star salicylic acid pimple patches"
-    },
-    {
-      "name": "Guess Who? Pokémon Edition",
-      "category": "Toys",
-      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
-      "query": "Guess Who Pokemon Edition game"
-    },
-    {
-      "name": "Primal Hatch Megalodon Hatching Shark Egg",
-      "category": "Toys",
-      "why": "Kids help a baby megalodon break out of its egg. The follow-up to last year's sold-out hatching dino.",
-      "query": "Primal Hatch Megalodon hatching shark egg"
-    },
-    {
-      "name": "PicassoTiles 100-Piece Magnetic Tiles",
-      "category": "Toys",
-      "why": "A big bucket of magnetic building tiles for castles, rockets and towers. Screen-free play that lasts well past Christmas.",
-      "query": "PicassoTiles 100 piece magnetic tiles"
-    },
-    {
-      "name": "CATAN On The Road Card Game",
-      "category": "Toys",
-      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
-      "query": "CATAN On The Road card game"
-    },
-    {
-      "name": "LEGO Snowman Ornaments",
-      "category": "Toys",
-      "why": "Build-your-own snowman ornaments for the tree. A festive little project for kids and adult LEGO fans.",
-      "query": "LEGO snowman ornaments"
     }
   ]
 }
