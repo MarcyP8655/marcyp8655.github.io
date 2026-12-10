@@ -1,14 +1,26 @@
 {
-  "updated": "2026-12-08",
-  "look": "holiday",
-  "round_note": "The season's top picks in toys, tech and beauty, 17 days before Christmas.",
+  "updated": "2026-12-10",
+  "look": "blackfriday",
+  "round_note": "Two weeks to go: the singing doll every kid wants, an Android-friendly tracker and a limited-edition lip mask join the list.",
   "picks": [
+    {
+      "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
+      "category": "Toys",
+      "why": "The doll that sings this year's biggest movie song, and the toy reviewers keep calling the trend of the season.",
+      "query": "KPop Demon Hunters Rumi Golden singing doll",
+      "spotlight": true
+    },
     {
       "name": "Guess Who? Pokémon Edition",
       "category": "Toys",
       "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
-      "query": "Guess Who Pokemon Edition game",
-      "spotlight": true
+      "query": "Guess Who Pokemon Edition game"
+    },
+    {
+      "name": "CATAN On The Road Card Game",
+      "category": "Toys",
+      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
+      "query": "CATAN On The Road card game"
     },
     {
       "name": "Primal Hatch Megalodon Hatching Shark Egg",
@@ -23,22 +35,10 @@
       "query": "PicassoTiles 100 piece magnetic tiles"
     },
     {
-      "name": "CATAN On The Road Card Game",
+      "name": "Melissa & Doug Sticker WOW! Stitch Stamper & Activity Pad",
       "category": "Toys",
-      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
-      "query": "CATAN On The Road card game"
-    },
-    {
-      "name": "Flip 7 With a Vengeance Card Game",
-      "category": "Toys",
-      "why": "A fast, push-your-luck card game the whole family can learn in minutes. Fits right in a stocking.",
-      "query": "Flip 7 With a Vengeance card game"
-    },
-    {
-      "name": "LEGO Snowman Ornaments",
-      "category": "Toys",
-      "why": "Build-your-own snowman ornaments for the tree. A festive little project for kids and adult LEGO fans.",
-      "query": "LEGO snowman ornaments"
+      "why": "A sticker stamper starring Stitch plus an activity pad. A budget-friendly pick from Amazon's Top Toys list.",
+      "query": "Melissa and Doug Sticker WOW Stitch"
     },
     {
       "name": "Amazon Echo Dot (5th Gen)",
@@ -46,6 +46,12 @@
       "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
       "query": "Amazon Echo Dot 5th Gen",
       "spotlight": true
+    },
+    {
+      "name": "Amazon Fire TV Stick 4K",
+      "category": "Tech",
+      "why": "Turns any TV into a smart TV with streaming apps and Alexa voice search. Great for a guest room or dorm.",
+      "query": "Amazon Fire TV Stick 4K"
     },
     {
       "name": "JBL Go 5 Portable Speaker",
@@ -60,16 +66,10 @@
       "query": "Apple AirTag"
     },
     {
-      "name": "Amazon Fire TV Stick 4K",
+      "name": "Tile by Life360 Bluetooth Tracker",
       "category": "Tech",
-      "why": "Turns any TV into a smart TV with streaming apps and Alexa voice search. Great for a guest room or dorm.",
-      "query": "Amazon Fire TV Stick 4K"
-    },
-    {
-      "name": "Anker Nano Travel Adapter (5-in-1)",
-      "category": "Tech",
-      "why": "One small plug with outlets and USB charging that works in most countries. Made for the frequent traveler.",
-      "query": "Anker Nano travel adapter 5-in-1"
+      "why": "Finds keys, wallets and bags with iPhone or Android. A great alternative to AirTag for Android users.",
+      "query": "Tile by Life360 Mate bluetooth tracker"
     },
     {
       "name": "Amazon Smart Plug",
@@ -78,10 +78,10 @@
       "query": "Amazon Smart Plug"
     },
     {
-      "name": "LANEIGE Lip Sleeping Mask",
+      "name": "LANEIGE Gummy Bear Overnight Lip Treatment",
       "category": "Beauty",
-      "why": "The overnight lip mask beauty editors keep calling the best stocking stuffer. Wakes up dry winter lips.",
-      "query": "LANEIGE Lip Sleeping Mask",
+      "why": "A limited-edition gummy bear flavor of the cult overnight lip mask, featured on Amazon's Top 100 Gifts list.",
+      "query": "LANEIGE Gummy Bear lip sleeping mask",
       "spotlight": true
     },
     {
@@ -97,10 +97,10 @@
       "query": "The Ordinary serum gift set"
     },
     {
-      "name": "Tweezerman Slant Tweezer",
+      "name": "Starface Hydro-Star Pimple Patches",
       "category": "Beauty",
-      "why": "The precise, long-lasting tweezer everyone ends up loving, and the brand sharpens it for free.",
-      "query": "Tweezerman slant tweezer"
+      "why": "Cheerful star-shaped patches that calm breakouts overnight. A teen favorite.",
+      "query": "Starface Hydro-Star salicylic acid pimple patches"
     },
     {
       "name": "Grace & Stella Under Eye Serum Roller",
@@ -109,10 +109,10 @@
       "query": "Grace and Stella under eye serum roller"
     },
     {
-      "name": "Starface Hydro-Star Pimple Patches",
+      "name": "Tweezerman Slant Tweezer",
       "category": "Beauty",
-      "why": "Cheerful star-shaped patches that calm breakouts overnight. A teen favorite.",
-      "query": "Starface Hydro-Star salicylic acid pimple patches"
+      "why": "The precise, long-lasting tweezer everyone ends up loving, and the brand sharpens it for free.",
+      "query": "Tweezerman slant tweezer"
     }
   ]
 }
