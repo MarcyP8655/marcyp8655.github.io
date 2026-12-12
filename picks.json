@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
-  "look": "blackfriday",
-  "round_note": "Two weeks to go: the singing doll every kid wants, an Android-friendly tracker and a limited-edition lip mask join the list.",
+  "updated": "2026-12-12",
+  "look": "winter",
+  "round_note": "Under two weeks to go: a Hogwarts LEGO build, an award-winning skincare set and the stocking stuffer beauty editors swear by.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -35,10 +35,10 @@
       "query": "PicassoTiles 100 piece magnetic tiles"
     },
     {
-      "name": "Melissa & Doug Sticker WOW! Stitch Stamper & Activity Pad",
+      "name": "LEGO Harry Potter Hogwarts House Crest",
       "category": "Toys",
-      "why": "A sticker stamper starring Stitch plus an activity pad. A budget-friendly pick from Amazon's Top Toys list.",
-      "query": "Melissa and Doug Sticker WOW Stitch"
+      "why": "A build-and-display crest for young wizards and adult Potter fans alike. Picked for Amazon's Top 100+ Gifts list.",
+      "query": "LEGO Harry Potter Hogwarts house crest"
     },
     {
       "name": "Amazon Echo Dot (5th Gen)",
@@ -103,16 +103,16 @@
       "query": "Starface Hydro-Star salicylic acid pimple patches"
     },
     {
-      "name": "Grace & Stella Under Eye Serum Roller",
+      "name": "Grace & Stella Under Eye Patches Trio",
       "category": "Beauty",
-      "why": "A cooling roller that helps tired, puffy eyes look fresher. Tiny enough for any stocking.",
-      "query": "Grace and Stella under eye serum roller"
+      "why": "De-puffing eye masks that one beauty site named the best beauty stocking stuffer on Amazon. A little spa moment for under $10.",
+      "query": "Grace and Stella under eye patches trio"
     },
     {
-      "name": "Tweezerman Slant Tweezer",
+      "name": "Tower 28 SOS Daily Rescue Set",
       "category": "Beauty",
-      "why": "The precise, long-lasting tweezer everyone ends up loving, and the brand sharpens it for free.",
-      "query": "Tweezerman slant tweezer"
+      "why": "The award-winning calming face spray in travel size, plus two skincare partners. Gentle enough for sensitive skin.",
+      "query": "Tower 28 SOS daily rescue set"
     }
   ]
 }
