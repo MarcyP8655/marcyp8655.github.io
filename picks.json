@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12",
-  "look": "winter",
-  "round_note": "Under two weeks to go: a Hogwarts LEGO build, an award-winning skincare set and the stocking stuffer beauty editors swear by.",
+  "updated": "2026-12-14",
+  "look": "peppermint",
+  "round_note": "With 11 days to Christmas, grab the toys most likely to sell out, like the singing Rumi doll, the hatching megalodon and Tickle Me Elmo.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -11,22 +11,22 @@
       "spotlight": true
     },
     {
-      "name": "Guess Who? Pokémon Edition",
-      "category": "Toys",
-      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
-      "query": "Guess Who Pokemon Edition game"
-    },
-    {
-      "name": "CATAN On The Road Card Game",
-      "category": "Toys",
-      "why": "A quick, travel-size take on the famous strategy game. A great stocking stuffer for game-night families.",
-      "query": "CATAN On The Road card game"
-    },
-    {
       "name": "Primal Hatch Megalodon Hatching Shark Egg",
       "category": "Toys",
       "why": "Kids help a baby megalodon break out of its egg. The follow-up to last year's sold-out hatching dino.",
       "query": "Primal Hatch Megalodon hatching shark egg"
+    },
+    {
+      "name": "Sesame Street Tickle Me Elmo Giggle Max",
+      "category": "Toys",
+      "why": "The classic giggling Elmo, bigger and more interactive. On The Toy Insider's Hot 20 list of toys likely to sell out.",
+      "query": "Tickle Me Elmo Giggle Max"
+    },
+    {
+      "name": "NeeDoh Nice Ice Baby Squishy Toy",
+      "category": "Toys",
+      "why": "The squishy collectible kids are hunting for this year. Buy from the official Schylling store to avoid knockoffs.",
+      "query": "NeeDoh Nice Ice Baby Schylling"
     },
     {
       "name": "PicassoTiles 100-Piece Magnetic Tiles",
@@ -35,10 +35,10 @@
       "query": "PicassoTiles 100 piece magnetic tiles"
     },
     {
-      "name": "LEGO Harry Potter Hogwarts House Crest",
+      "name": "Guess Who? Pokémon Edition",
       "category": "Toys",
-      "why": "A build-and-display crest for young wizards and adult Potter fans alike. Picked for Amazon's Top 100+ Gifts list.",
-      "query": "LEGO Harry Potter Hogwarts house crest"
+      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
+      "query": "Guess Who Pokemon Edition game"
     },
     {
       "name": "Amazon Echo Dot (5th Gen)",
