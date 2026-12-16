@@ -199,6 +199,43 @@ footer strong { color: var(--ink); }
   .spot { min-height: 280px; }
   .spot .rank { font-size: 96px; }
 }
+
+/* Live charts panel (top) */
+.live { margin-top: 40px; position: relative; border-radius: 26px; padding: 26px 26px 28px; color: var(--hero-ink);
+  background: radial-gradient(120% 120% at 100% 0%, color-mix(in srgb, var(--gold) 20%, transparent), transparent 50%), linear-gradient(160deg, var(--hero), var(--hero-2));
+  box-shadow: 0 0 0 3px var(--gold), 0 26px 50px -28px rgba(0,0,0,.7); }
+.live-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; margin-bottom: 20px; }
+.live-head h2 { margin: 6px 0 0; font: 900 clamp(32px, 4.4vw, 52px)/1 var(--display); }
+.live-head h2 em { color: var(--gold); }
+.live-head p { margin: 0; color: var(--hero-muted); max-width: 38ch; }
+.onair { display: inline-flex; align-items: center; gap: 8px; font: 700 12px/1 var(--body); letter-spacing: .2em; text-transform: uppercase; background: #e0182d; color: #fff; padding: 7px 12px 7px 10px; border-radius: 999px; }
+.onair::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #fff; }
+.charts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.chart { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: center; text-decoration: none; padding: 16px; border-radius: 16px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+.chart:hover { border-color: var(--gold); background: rgba(255,255,255,.13); }
+.chart .ci { grid-row: span 2; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--gold); color: var(--gold-ink); }
+.chart .ci svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.chart strong { font: 900 19px/1.15 var(--display); }
+.chart span.d { color: var(--hero-muted); font-size: 13.5px; line-height: 1.3; }
+.chart.hot { grid-column: span 2; grid-row: span 2; align-content: end; padding: 24px; background-image: radial-gradient(90% 90% at 100% 0%, color-mix(in srgb, var(--gold) 26%, transparent), transparent 60%); background: rgba(255,255,255,.14); border-color: var(--gold); }
+.chart.hot strong { font-size: clamp(26px, 3vw, 34px); }
+.chart.hot .ci { width: 58px; height: 58px; }
+.chart.hot .ci svg { width: 32px; height: 32px; }
+.chart.hot::after { content: "Most popular"; position: absolute; right: 14px; top: 14px; font: 700 11px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); background: var(--gold); padding: 6px 9px; border-radius: 999px; }
+:root[data-look="peppermint"] .chart .ci, :root[data-look="peppermint"] .chart.hot::after { background: #fff; color: var(--hero-2); }
+@media (prefers-reduced-motion: no-preference) { .onair::before { animation: pulse 1.4s ease-in-out infinite; } }
+@keyframes pulse { 50% { opacity: .25; transform: scale(.7); } }
+@media (max-width: 960px) { .charts { grid-template-columns: repeat(2, 1fr); } .chart.hot { grid-row: auto; } }
+@media (max-width: 620px) {
+  .live { padding: 20px 16px 22px; border-radius: 20px; margin-top: 28px; }
+  .charts { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .chart { grid-template-columns: 1fr; padding: 14px; }
+  .chart .ci { grid-row: auto; width: 38px; height: 38px; }
+  .chart.hot { grid-column: span 2; grid-template-columns: auto 1fr; }
+  .chart.hot .ci { grid-row: span 2; }
+  .chart.hot::after { position: static; grid-column: 1 / -1; justify-self: start; margin-top: 6px; }
+  .chart span.d { font-size: 13px; }
+}
 </style>
 </head>
 <body>
@@ -236,6 +273,14 @@ footer strong { color: var(--ink); }
     <a href="#sets"><span class="ic" data-icon="Gift"></span><strong>Gift Sets</strong><span>Boxed and ready to wrap</span></a>
   </nav>
 
+  <section id="live" class="live" aria-labelledby="liveTitle">
+    <div class="live-head">
+      <div><span class="onair">Live</span><h2 id="liveTitle">Amazon's <em>best-seller</em> charts</h2></div>
+      <p>What's selling fastest on Amazon right now, updated hourly. Tap a chart to see the full ranking.</p>
+    </div>
+    <div class="charts" id="shelves"></div>
+  </section>
+
   <section id="big3">
     <div class="head"><div><p class="eyebrow">This week's</p><h2>The <em>Big 3</em></h2></div><p class="side" id="roundNote"></p></div>
     <div class="big3" id="big3list"></div>
@@ -270,10 +315,6 @@ footer strong { color: var(--ink); }
 
 <div class="band">
   <div class="wrap">
-    <section>
-      <div class="head"><div><p class="eyebrow">Updated hourly by Amazon</p><h2>Live <em>best-seller</em> charts</h2></div><p class="side">See what's selling fastest right now, in every department.</p></div>
-      <div class="shelves" id="shelves"></div>
-    </section>
     <section>
       <div class="head"><div><p class="eyebrow">Budget-friendly</p><h2>Gifts <em>under $25</em></h2></div><p class="side">Amazon search, filtered to $25 and below.</p></div>
       <div class="budget" id="budget"></div>
@@ -312,10 +353,11 @@ const SHELVES = [
   ["Toys & Games", "Best sellers", "/gp/bestsellers/toys-and-games/"],
   ["Electronics", "Best sellers", "/gp/bestsellers/electronics/"],
   ["Beauty", "Best sellers", "/gp/bestsellers/beauty/"],
-  ["Hot New Releases", "Fastest-selling new arrivals", "/gp/new-releases/"]
+  ["Hot New Releases", "Fastest-selling new arrivals", "/gp/new-releases/"],
+  ["Most Wished For", "What shoppers are adding to wish lists", "/gp/most-wished-for/"]
 ];
 const BUDGET = ["stocking stuffers", "toys for kids", "tech gadgets", "beauty gifts", "gifts for men", "gifts for women", "white elephant gifts", "pet toys"];
-const TICKER = ["Top Toys", "Top Tech", "Top Beauty", "Ready-to-gift sets", "Refreshed every other day", "Tap any gift to see today's price on Amazon"];
+const TICKER = ["Top Toys", "Top Tech", "Top Beauty", "Ready-to-gift sets", "Live best-seller charts", "Refreshed every other day", "Tap any gift to see today's price on Amazon"];
 
 const ICONS = {
   Tech: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3"/><path d="M12.5 7.5l-2 3.5h3l-2 3.5"/>',
@@ -401,7 +443,20 @@ function renderStatic() {
   const m = document.getElementById("setmore");
   SETMORE.forEach(([t2, q, x], i) => m.appendChild(el("a", { class: i ? "btn ghost" : "btn", href: search(q, x), ...LINK }, t2)));
   const sh = document.getElementById("shelves");
-  SHELVES.forEach(([t2, d2, path]) => { const a = el("a", { class: "shelf", href: amz(path), ...LINK }); a.appendChild(el("strong", {}, t2)); a.appendChild(el("span", {}, d2)); sh.appendChild(a); });
+  const CHART_IC = {
+    trend: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+    bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+    tag: '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/>',
+    star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'
+  };
+  const chartIcon = (path) => path.includes("movers") ? "trend" : path.includes("deals") ? "tag" : path.includes("new-releases") ? "bolt" : path.includes("most-gifted") || path.includes("wished") ? "star" : null;
+  SHELVES.forEach(([t2, d2, path], i) => {
+    const a = el("a", { class: i === 0 ? "chart hot" : "chart", href: amz(path), ...LINK });
+    const ic = el("span", { class: "ci", "aria-hidden": "true" });
+    const k = chartIcon(path);
+    ic.innerHTML = k ? `<svg viewBox="0 0 24 24">${CHART_IC[k]}</svg>` : (/toys/.test(path) ? svg("Toys") : /electronics/.test(path) ? svg("Tech") : /beauty/.test(path) ? svg("Beauty") : `<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`);
+    a.appendChild(ic); a.appendChild(el("strong", {}, t2)); a.appendChild(el("span", { class: "d" }, d2)); sh.appendChild(a);
+  });
   const b = document.getElementById("budget");
   BUDGET.forEach(q => { const a = el("a", { href: search(q, "&rh=p_36%3A-2500"), ...LINK }, q); a.appendChild(el("b", {}, "≤$25")); b.appendChild(a); });
   const q = document.getElementById("amzq"), go = document.getElementById("amzgo");
