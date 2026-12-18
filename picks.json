@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16",
-  "look": "cocoa",
-  "round_note": "Nine days to go: shop the live best-seller charts up top, then grab a top toy, gadget or stocking stuffer while it still arrives in time.",
+  "updated": "2026-12-18",
+  "look": "holiday",
+  "round_note": "One week to Christmas: look for \"Arrives before Christmas\" on the Amazon page, and fill stockings with these small, fast-selling finds.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -35,10 +35,10 @@
       "query": "PicassoTiles 100 piece magnetic tiles"
     },
     {
-      "name": "Guess Who? Pokémon Edition",
+      "name": "Clickeez Keyboard Key Fidget Keychain",
       "category": "Toys",
-      "why": "The classic guessing game with Pokémon faces. On Amazon's 2026 Top Toys list and easy for ages 6 and up.",
-      "query": "Guess Who Pokemon Edition game"
+      "why": "Clicky keyboard-key keychains that kids collect and trade, one of this year's hottest collectibles. A perfect stocking stuffer.",
+      "query": "Clickeez keyboard key fidget keychain"
     },
     {
       "name": "Amazon Echo Dot (5th Gen)",
@@ -72,10 +72,10 @@
       "query": "Tile by Life360 Mate bluetooth tracker"
     },
     {
-      "name": "Amazon Smart Plug",
+      "name": "Glocusent Neck Reading Light",
       "category": "Tech",
-      "why": "Put the tree lights or coffee maker on a timer and control them with Alexa. An easy, low-cost first smart-home gift.",
-      "query": "Amazon Smart Plug"
+      "why": "A hands-free, rechargeable book light that wraps around the neck. Named one of Amazon's best stocking stuffers this year.",
+      "query": "Glocusent neck reading light"
     },
     {
       "name": "LANEIGE Gummy Bear Overnight Lip Treatment",
@@ -109,10 +109,10 @@
       "query": "Grace and Stella under eye patches trio"
     },
     {
-      "name": "Tower 28 SOS Daily Rescue Set",
+      "name": "NYX Fat Oil Lip Drip",
       "category": "Beauty",
-      "why": "The award-winning calming face spray in travel size, plus two skincare partners. Gentle enough for sensitive skin.",
-      "query": "Tower 28 SOS daily rescue set"
+      "why": "A glossy, nourishing lip oil that beauty editors rank among the best stocking stuffers on Amazon. Comes in lots of shades.",
+      "query": "NYX Fat Oil Lip Drip"
     }
   ]
 }
