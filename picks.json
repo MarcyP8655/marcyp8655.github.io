@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20",
-  "look": "blackfriday",
-  "round_note": "Amazon's Super Sunday deals end today: shop the charts up top, check for \"Arrives before Christmas,\" and send an eGift card if time runs out.",
+  "updated": "2026-12-22",
+  "look": "winter",
+  "round_note": "3 days to go: Prime one-day orders run through Dec 23 and same-day delivery through Christmas Eve in many areas. Check the delivery date, or send a gift that arrives instantly.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -41,11 +41,17 @@
       "query": "Clickeez keyboard key fidget keychain"
     },
     {
+      "name": "Amazon eGift Card",
+      "category": "Tech",
+      "why": "The never-late gift: it arrives by email or text in minutes, even on Christmas Eve. Pick a design and let them choose.",
+      "query": "Amazon eGift card Christmas",
+      "spotlight": true
+    },
+    {
       "name": "Amazon Echo Dot (5th Gen)",
       "category": "Tech",
       "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
-      "query": "Amazon Echo Dot 5th Gen",
-      "spotlight": true
+      "query": "Amazon Echo Dot 5th Gen"
     },
     {
       "name": "Amazon Fire TV Stick 4K",
@@ -66,16 +72,10 @@
       "query": "Apple AirTag"
     },
     {
-      "name": "Amazon eGift Card",
+      "name": "Audible Gift Membership",
       "category": "Tech",
-      "why": "The never-late gift: it arrives by email or text in minutes, even on Christmas Eve. Pick a design and let them choose.",
-      "query": "Amazon eGift card Christmas"
-    },
-    {
-      "name": "Glocusent Neck Reading Light",
-      "category": "Tech",
-      "why": "A hands-free, rechargeable book light that wraps around the neck. Named one of Amazon's best stocking stuffers this year.",
-      "query": "Glocusent neck reading light"
+      "why": "A digital gift that arrives instantly by email: months of audiobooks for the commuter, walker or road-tripper. Nothing to ship, so it's never late.",
+      "query": "Audible gift membership"
     },
     {
       "name": "LANEIGE Gummy Bear Overnight Lip Treatment",
