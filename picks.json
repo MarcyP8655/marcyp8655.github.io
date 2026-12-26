@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24",
-  "look": "peppermint",
-  "round_note": "Merry Christmas Eve! Look for \"FREE Delivery Today\" and order early in the day, or send an eGift card or Audible gift that arrives in minutes.",
+  "updated": "2026-12-26",
+  "look": "cocoa",
+  "round_note": "Christmas is over and the after-Christmas sales are on: here's where to spend those new Amazon gift cards.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -41,17 +41,17 @@
       "query": "Clickeez keyboard key fidget keychain"
     },
     {
-      "name": "Amazon eGift Card",
-      "category": "Tech",
-      "why": "The never-late gift: it arrives by email or text in minutes, even on Christmas Eve. Pick a design and let them choose.",
-      "query": "Amazon eGift card Christmas",
-      "spotlight": true
-    },
-    {
       "name": "Amazon Echo Dot (5th Gen)",
       "category": "Tech",
       "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
-      "query": "Amazon Echo Dot 5th Gen"
+      "query": "Amazon Echo Dot 5th Gen",
+      "spotlight": true
+    },
+    {
+      "name": "Tozo A1 Wireless Earbuds",
+      "category": "Tech",
+      "why": "Budget-friendly wireless earbuds with a pocket charging case, a popular after-Christmas deal. An easy way to spend a gift card.",
+      "query": "Tozo A1 wireless earbuds"
     },
     {
       "name": "Amazon Fire TV Stick 4K",
@@ -72,10 +72,10 @@
       "query": "Apple AirTag"
     },
     {
-      "name": "Audible Gift Membership",
+      "name": "Tile by Life360 Mate Bluetooth Tracker",
       "category": "Tech",
-      "why": "A digital gift that arrives instantly by email: months of audiobooks for the commuter, walker or road-tripper. Nothing to ship, so it's never late.",
-      "query": "Audible gift membership"
+      "why": "Clip it to keys or a bag and find it from your phone, on iPhone or Android. Marked down in Amazon's after-Christmas sale.",
+      "query": "Tile by Life360 Mate"
     },
     {
       "name": "LANEIGE Gummy Bear Overnight Lip Treatment",
