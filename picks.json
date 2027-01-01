@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30",
-  "look": "blackfriday",
-  "round_note": "Amazon's Winter Sale is on: the Echo Dot is at an all-time low and beauty deals run up to 55% off, so start 2027 with a treat.",
+  "updated": "2027-01-01",
+  "look": "winter",
+  "round_note": "Happy New Year! Amazon's Winter Sale is still on, with fitness and wellness deals for your 2027 goals.",
   "picks": [
     {
       "name": "KPop Demon Hunters HUNTR/X Rumi \"Golden\" Singing Doll",
@@ -41,11 +41,17 @@
       "query": "Clickeez keyboard key fidget keychain"
     },
     {
+      "name": "Renpho Smart Body Scale",
+      "category": "Tech",
+      "why": "A Bluetooth bathroom scale that tracks weight, BMI and body fat in its app. An easy first step for New Year's goals.",
+      "query": "Renpho smart scale body fat",
+      "spotlight": true
+    },
+    {
       "name": "Amazon Echo Dot (5th Gen)",
       "category": "Tech",
       "why": "A small smart speaker with fuller sound for music, timers and Alexa questions. The easiest first smart-home gift.",
-      "query": "Amazon Echo Dot 5th Gen",
-      "spotlight": true
+      "query": "Amazon Echo Dot 5th Gen"
     },
     {
       "name": "Tozo A1 Wireless Earbuds",
@@ -64,12 +70,6 @@
       "category": "Tech",
       "why": "A pocket-size, waterproof Bluetooth speaker with surprisingly big sound. Comes in bright, gift-ready colors.",
       "query": "JBL Go 5 portable speaker"
-    },
-    {
-      "name": "Renpho Smart Body Scale",
-      "category": "Tech",
-      "why": "A Bluetooth bathroom scale that syncs weight and body stats to your phone. A popular after-Christmas deal for New Year's goals.",
-      "query": "Renpho smart scale body fat"
     },
     {
       "name": "Tile by Life360 Mate Bluetooth Tracker",
