@@ -21,6 +21,9 @@
 :root[data-look="winter"] { --hero: #12305a; --hero-2: #0a1c38; --hero-ink: #f1f7fd; --hero-muted: #c4d8ee; --accent: #2f6fb3; --accent-ink: #fff; --alt: #5d8fc4; --gold: #dfeaf6; --gold-ink: #0f2340; --paper: #eef4f9; --card: #ffffff; --ink: #0f2340; --muted: #4f6478; --line: #d3e1ec; }
 :root[data-look="peppermint"] { --hero: #b3122e; --hero-2: #860a20; --hero-ink: #fff7f7; --hero-muted: #ffd9de; --accent: #12805f; --accent-ink: #fff; --alt: #c8102e; --gold: #ffffff; --gold-ink: #860a20; --paper: #fff6f5; --card: #ffffff; --ink: #2b1316; --muted: #7a5a5e; --line: #f2d6d6; }
 :root[data-look="cocoa"] { --hero: #3a2216; --hero-2: #24130b; --hero-ink: #fbefe1; --hero-muted: #e3cdb6; --accent: #b5562b; --accent-ink: #fff; --alt: #7a4426; --gold: #e8b46b; --gold-ink: #2b1606; --paper: #f6ecdf; --card: #fffaf3; --ink: #2e1d14; --muted: #74594a; --line: #e5d3c0; }
+:root[data-look="newyear"] { --hero: #0b1538; --hero-2: #050b1f; --hero-ink: #f7f3ff; --hero-muted: #c9cfe8; --accent: #e0338a; --accent-ink: #fff; --alt: #7c4dff; --gold: #f5c542; --gold-ink: #241a00; --paper: #f6f4fb; --card: #ffffff; --ink: #141a33; --muted: #5a5f7a; --line: #e2def0; }
+:root[data-look="confetti"] { --hero: #4b1d8f; --hero-2: #2b0f5c; --hero-ink: #fff8f0; --hero-muted: #e4d6ff; --accent: #ff4f8b; --accent-ink: #fff; --alt: #14b8a6; --gold: #ffd23f; --gold-ink: #2b1a00; --paper: #fff9f0; --card: #ffffff; --ink: #2a1542; --muted: #6d5a80; --line: #f0e2d6; }
+:root[data-look="champagne"] { --hero: #1c1610; --hero-2: #0a0806; --hero-ink: #fbf5ea; --hero-muted: #e0d3bd; --accent: #c79a3b; --accent-ink: #1a1206; --alt: #8a6d3b; --gold: #f0d08a; --gold-ink: #1a1206; --paper: #faf6ee; --card: #fffdf8; --ink: #1e1912; --muted: #6f6452; --line: #eadfca; }
 @media (prefers-color-scheme: dark) {
   :root { --paper: color-mix(in srgb, var(--hero-2) 88%, #000); --card: color-mix(in srgb, var(--hero) 55%, #111); --ink: #f6efe4; --muted: #cbbfae; --line: rgba(255, 255, 255, .13); color-scheme: dark; }
 }
@@ -236,6 +239,35 @@ footer strong { color: var(--ink); }
   .chart.hot::after { position: static; grid-column: 1 / -1; justify-self: start; margin-top: 6px; }
   .chart span.d { font-size: 13px; }
 }
+
+/* New Year mode (Dec 26 - Jan 31) */
+.ny .lights::before { border-bottom-color: rgba(255,255,255,.25); }
+.ny .lights i { width: 10px; height: 10px; border-radius: 50%; }
+.ny .lights i::before { display: none; }
+.ny .snow span { width: var(--w); height: var(--h); background: var(--c); border-radius: 2px; font-size: 0; text-shadow: none; opacity: .95; }
+.ny .count { background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.35), transparent 40%), linear-gradient(145deg, var(--gold), color-mix(in srgb, var(--gold) 60%, var(--accent))); color: var(--gold-ink);
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--gold) 35%, transparent), 0 0 60px 10px color-mix(in srgb, var(--gold) 35%, transparent), 0 30px 60px -20px rgba(0,0,0,.6); }
+.ny .count::before, .ny .count::after { display: none; }
+.ny .count .num { font-size: clamp(56px, 7.2vw, 96px); letter-spacing: -.02em; }
+@media (max-width: 960px) { .ny .count { margin-left: 18px; } }
+.ny .count .sub { color: var(--gold-ink); opacity: .85; }
+.ny .count { isolation: isolate; }
+.ny .count .rays { position: absolute; inset: -18px; border-radius: 50%; background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gold) 55%, transparent) 0 4deg, transparent 4deg 18deg); -webkit-mask: radial-gradient(circle, transparent 62%, #000 63%, #000 70%, transparent 71%); mask: radial-gradient(circle, transparent 62%, #000 63%, #000 70%, transparent 71%); z-index: -1; }
+.count .rays { display: none; }
+.ny .count .rays { display: block; }
+.ny .wrapart { background: radial-gradient(circle at 20% 30%, var(--gold) 0 5px, transparent 6px), radial-gradient(circle at 75% 22%, #fff 0 4px, transparent 5px), radial-gradient(circle at 62% 78%, var(--gold) 0 4px, transparent 5px), radial-gradient(circle at 30% 80%, #fff 0 3px, transparent 4px), radial-gradient(circle at 88% 60%, #fff 0 3px, transparent 4px), linear-gradient(135deg, var(--a), color-mix(in srgb, var(--a) 70%, #000)); }
+.ny .wrapart::before, .ny .wrapart::after { display: none; }
+.ny .set::after { content: "✨"; }
+.fw { position: absolute; width: 0; height: 0; pointer-events: none; display: none; }
+.ny .fw { display: block; }
+.fw i { position: absolute; left: 0; top: 0; width: 3px; height: 26px; border-radius: 2px; background: linear-gradient(to top, transparent, var(--c)); transform-origin: 50% 0; transform: rotate(var(--r)) translateY(12px) scaleY(.2); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .fw i { animation: burst 2.8s ease-out infinite; animation-delay: var(--dl); }
+  .ny .count { animation: glow 3s ease-in-out infinite; }
+}
+@keyframes burst { 0% { opacity: 0; transform: rotate(var(--r)) translateY(4px) scaleY(.2); } 12% { opacity: 1; } 45% { opacity: 1; transform: rotate(var(--r)) translateY(46px) scaleY(1); } 70%, 100% { opacity: 0; transform: rotate(var(--r)) translateY(64px) scaleY(.3); } }
+@keyframes glow { 50% { box-shadow: 0 0 0 10px color-mix(in srgb, var(--gold) 45%, transparent), 0 0 90px 20px color-mix(in srgb, var(--gold) 45%, transparent), 0 30px 60px -20px rgba(0,0,0,.6); } }
+@media (max-width: 620px) { .fw.f3 { display: none !important; } }
 </style>
 </head>
 <body>
@@ -243,6 +275,7 @@ footer strong { color: var(--ink); }
 
 <header class="hero">
   <div class="lights" aria-hidden="true"><div class="row" id="lights"></div></div>
+  <div class="fw f1" style="left:8%;top:60px" aria-hidden="true"></div><div class="fw f2" style="left:52%;top:40px" aria-hidden="true"></div><div class="fw f3" style="left:88%;top:210px" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div>
       <p class="kicker" id="kicker">Holiday Gift Shop</p>
@@ -256,7 +289,7 @@ footer strong { color: var(--ink); }
       </div>
     </div>
     <div class="count" id="count" aria-live="polite">
-      <div class="num" id="countNum">17</div>
+      <div class="rays" aria-hidden="true"></div><div class="num" id="countNum">17</div>
       <div class="lbl" id="countLbl">days to Christmas</div>
       <div class="sub" id="countSub">Shop early, wrap happy</div>
     </div>
@@ -267,10 +300,10 @@ footer strong { color: var(--ink); }
 
 <main class="wrap">
   <nav class="jump" aria-label="Jump to a gift section">
-    <a href="#toys"><span class="ic" data-icon="Toys"></span><strong>Top Toys</strong><span>Kids' wish-list hits</span></a>
-    <a href="#tech"><span class="ic" data-icon="Tech"></span><strong>Top Tech</strong><span>Gadgets under the tree</span></a>
+    <a href="#toys"><span class="ic" data-icon="Toys"></span><strong>Top Toys</strong><span data-ny="This year's favorites">Kids' wish-list hits</span></a>
+    <a href="#tech"><span class="ic" data-icon="Tech"></span><strong>Top Tech</strong><span data-ny="Fresh-start gadgets">Gadgets under the tree</span></a>
     <a href="#beauty"><span class="ic" data-icon="Beauty"></span><strong>Top Beauty</strong><span>Glow-up gifts</span></a>
-    <a href="#sets"><span class="ic" data-icon="Gift"></span><strong>Gift Sets</strong><span>Boxed and ready to wrap</span></a>
+    <a href="#sets"><span class="ic" data-icon="Gift"></span><strong>Gift Sets</strong><span data-ny="Treat yourself">Boxed and ready to wrap</span></a>
   </nav>
 
   <section id="live" class="live" aria-labelledby="liveTitle">
@@ -287,17 +320,17 @@ footer strong { color: var(--ink); }
   </section>
 
   <section id="toys">
-    <div class="head"><div><p class="eyebrow">Wish-list winners</p><h2>Top <em>Toys</em></h2></div><p class="side">What kids are asking Santa for this year.</p></div>
+    <div class="head"><div><p class="eyebrow">Wish-list winners</p><h2>Top <em>Toys</em></h2></div><p class="side" data-ny="The toys kids are loving right now.">What kids are asking Santa for this year.</p></div>
     <div class="grid" data-cat="Toys"></div>
   </section>
 
   <section id="tech">
-    <div class="head"><div><p class="eyebrow">Gadgets they'll actually use</p><h2>Top <em>Tech</em></h2></div><p class="side">Smart, small and easy to wrap.</p></div>
+    <div class="head"><div><p class="eyebrow">Gadgets they'll actually use</p><h2>Top <em>Tech</em></h2></div><p class="side" data-ny="Smart gadgets to start the year right.">Smart, small and easy to wrap.</p></div>
     <div class="grid" data-cat="Tech"></div>
   </section>
 
   <section id="beauty">
-    <div class="head"><div><p class="eyebrow">For the glow-getter</p><h2>Top <em>Beauty</em></h2></div><p class="side">Stocking stuffers and self-care favorites.</p></div>
+    <div class="head"><div><p class="eyebrow">For the glow-getter</p><h2>Top <em>Beauty</em></h2></div><p class="side" data-ny="New year, new glow: self-care favorites.">Stocking stuffers and self-care favorites.</p></div>
     <div class="grid" data-cat="Beauty"></div>
   </section>
 
@@ -307,7 +340,7 @@ footer strong { color: var(--ink); }
   </section>
 
   <section id="sets">
-    <div class="head"><div><p class="eyebrow">Ready to gift</p><h2>Beauty <em>gift sets</em></h2></div><p class="side">Boxed and ready to wrap. Tap to see today's price.</p></div>
+    <div class="head"><div><p class="eyebrow" data-ny="Treat yourself">Ready to gift</p><h2>Beauty <em>gift sets</em></h2></div><p class="side" data-ny="Boxed sets worth spending that gift card on.">Boxed and ready to wrap. Tap to see today's price.</p></div>
     <div class="sets" id="setlist"></div>
     <div class="setmore" id="setmore"></div>
   </section>
@@ -401,7 +434,7 @@ function card(p, i) {
 }
 function apply(d) {
   if (!d || !Array.isArray(d.picks)) return;
-  const LOOKS = ["holiday", "blackfriday", "winter", "peppermint", "cocoa"];
+  const LOOKS = ["holiday", "blackfriday", "winter", "peppermint", "cocoa", "newyear", "confetti", "champagne"];
   document.documentElement.dataset.look = LOOKS.includes(d.look) ? d.look : "holiday";
   document.getElementById("updated").textContent = fmtDate(d.updated);
   document.getElementById("roundNote").textContent = d.round_note || "";
@@ -466,10 +499,13 @@ function renderStatic() {
 }
 function season() {
   const now = new Date(), y = now.getFullYear(), m = now.getMonth(), d = now.getDate();
-  const inSeason = (m === 10 && d >= 15) || m === 11 || (m === 0 && d <= 6);
-  if (!inSeason) { document.getElementById("kicker").textContent = "Gift Shop"; return; }
-  document.documentElement.classList.add("festive");
-  const colors = ["#ff3b3b", "#ffd23f", "#3ddc84", "#3fa9ff", "#ff9f1c", "#ff5fa2"];
+  const xmas = (m === 10 && d >= 15) || (m === 11 && d <= 25);
+  const ny = (m === 11 && d >= 26) || m === 0;
+  if (!xmas && !ny) { document.getElementById("kicker").textContent = "Gift Shop"; return; }
+  const root = document.documentElement;
+  root.classList.add("festive");
+  if (ny) root.classList.add("ny");
+  const colors = ny ? ["#f5c542", "#ffffff", "#ff4f8b", "#38e1d0", "#b18cff", "#ffd9a0"] : ["#ff3b3b", "#ffd23f", "#3ddc84", "#3fa9ff", "#ff9f1c", "#ff5fa2"];
   const row = document.getElementById("lights"), n = Math.max(12, Math.round(window.innerWidth / 44));
   for (let i = 0; i < n; i++) {
     const b = document.createElement("i"), t = i / (n - 1);
@@ -479,20 +515,36 @@ function season() {
     row.appendChild(b);
   }
   const snow = document.getElementById("snow"), flakes = ["❄", "❅", "❆", "•"];
-  for (let i = 0; i < 34; i++) {
-    const f = el("span", {}, flakes[i % 4]);
+  for (let i = 0; i < (ny ? 44 : 34); i++) {
+    const f = el("span", {}, ny ? "" : flakes[i % 4]);
     f.style.setProperty("--x", (Math.random() * 100).toFixed(1) + "%");
     f.style.setProperty("--s", (8 + Math.random() * 13).toFixed(0) + "px");
-    f.style.setProperty("--t", (9 + Math.random() * 10).toFixed(1) + "s");
+    f.style.setProperty("--t", ((ny ? 7 : 9) + Math.random() * 10).toFixed(1) + "s");
     f.style.setProperty("--dl", (-Math.random() * 18).toFixed(1) + "s");
+    if (ny) { f.style.setProperty("--c", colors[i % colors.length]); f.style.setProperty("--w", (6 + Math.random() * 5).toFixed(0) + "px"); f.style.setProperty("--h", (9 + Math.random() * 7).toFixed(0) + "px"); }
     snow.appendChild(f);
   }
-  const days = Math.round((new Date(y, 11, 25) - new Date(y, m, d)) / 86400000);
   const num = document.getElementById("countNum"), lbl = document.getElementById("countLbl"), sub = document.getElementById("countSub");
+  if (ny) {
+    const yr = m === 11 ? y + 1 : y;
+    document.querySelectorAll(".fw").forEach((fw, k) => {
+      for (let i = 0; i < 12; i++) { const r = el("i"); r.style.setProperty("--r", (i * 30) + "deg"); r.style.setProperty("--c", colors[(i + k) % colors.length]); r.style.setProperty("--dl", (k * 0.9) + "s"); fw.appendChild(r); }
+    });
+    document.getElementById("kicker").textContent = "New Year Shop";
+    document.getElementById("lede").textContent = "Start " + yr + " with the top toys, tech and beauty finds on Amazon, hand-picked from the best-seller charts and refreshed every other day.";
+    document.title = "Marcy's Finds · New Year Shop";
+    document.querySelectorAll("[data-ny]").forEach(e => e.textContent = e.dataset.ny);
+    const t = document.getElementById("ticker"); t.textContent = "";
+    const NYT = ["Happy New Year", "New year, new finds", "Top Toys", "Top Tech", "Top Beauty", yr + " goals start here", "Live best-seller charts", "Refreshed every other day"];
+    [...NYT, ...NYT, ...NYT, ...NYT].forEach(s2 => t.appendChild(el("span", {}, s2)));
+    if (m === 11) { const dd = Math.round((new Date(yr, 0, 1) - new Date(y, m, d)) / 86400000); num.textContent = dd; lbl.textContent = dd === 1 ? "day to " + yr : "days to " + yr; sub.textContent = "Ring it in with a treat"; }
+    else { num.textContent = yr; lbl.textContent = "Happy New Year"; sub.textContent = "New year, new finds"; }
+    return;
+  }
+  const days = Math.round((new Date(y, 11, 25) - new Date(y, m, d)) / 86400000);
   if (days > 1) { num.textContent = days; lbl.textContent = "days to Christmas"; sub.textContent = days <= 10 ? "Check delivery dates!" : "Shop early, wrap happy"; }
   else if (days === 1) { num.textContent = "1"; lbl.textContent = "day to Christmas"; sub.textContent = "Last-minute magic"; }
-  else if (days === 0) { num.textContent = "🎄"; lbl.textContent = "Merry Christmas"; sub.textContent = "Enjoy the day!"; }
-  else { num.textContent = "✦"; lbl.textContent = "Happy New Year"; sub.textContent = "Fresh finds ahead"; }
+  else { num.textContent = "🎄"; lbl.textContent = "Merry Christmas"; sub.textContent = "Enjoy the day!"; }
 }
 renderStatic();
 season();
